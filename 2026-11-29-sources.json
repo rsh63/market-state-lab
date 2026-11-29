@@ -1,0 +1,82 @@
+{
+  "cutoff": "November 29, 2026, 6:30 a.m. CST (12:30 UTC)",
+  "stories": [
+    {
+      "category": "AI / machine learning",
+      "title": "Training agents to think while the world keeps moving",
+      "slug": "real-time-reasoning",
+      "credit": "Schneider et al. \u00b7 arXiv \u00b7 Nov 24, 2026",
+      "url": "https://arxiv.org/abs/2611.33513",
+      "facts": "A November 24 preprint let agents observe a changing game while deciding when to act. In Frogger and Snake, the authors report average reward gains of 33% on familiar tasks and 55% on out-of-distribution tasks versus their strongest baseline without real-time reasoning training.",
+      "inference": "Let the order book advance during policy inference. A fast, less accurate decision can beat a better decision delivered after a quote expires.",
+      "uncertainty": "The gains are game rewards; neither market fills nor trading returns were tested.",
+      "alt": "Bars show reported game reward gains of 33% on familiar tasks and 55% on out-of-distribution tasks versus the strongest non-real-time-training baseline."
+    },
+    {
+      "category": "Quantitative finance",
+      "title": "A carbon cap changes how a credit model prices default risk",
+      "slug": "carbon-credit",
+      "credit": "Liao & Agarwal \u00b7 arXiv \u00b7 Nov 25, 2026",
+      "url": "https://arxiv.org/abs/2611.34771",
+      "facts": "A November 25 preprint models power producers choosing emissions under a cap. The model imposes no carbon cost while the cap is slack; a binding cap makes the allowance price matter. Calibration to 35 European producers reproduced the average 2018\u201324 allowance price.",
+      "inference": "For utility credit stress tests, run separate slack-cap and binding-cap cases over each bond\u2019s remaining life. A uniform carbon charge misses the change in behavior.",
+      "uncertainty": "Matching the historical mean does not validate default probabilities or the timing of a binding cap.",
+      "alt": "Two model cases compare a slack emissions cap with no carbon cost to a binding cap where firms meet the limit."
+    },
+    {
+      "category": "U.S. markets",
+      "title": "The 10-year Treasury yield rose nine basis points after Thanksgiving",
+      "slug": "treasury-curve",
+      "credit": "U.S. Treasury \u00b7 Nov 25 and 27, 2026",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?field_tdr_date_value=2026&type=daily_treasury_yield_curve",
+      "facts": "Treasury\u2019s daily par rates rose from 4.61% to 4.69% at two years and from 4.85% to 4.94% at ten years between November 25 and 27. The ten-minus-two-year spread widened just one basis point, to 25.",
+      "inference": "Stress-test SPY and QQQ against a rise in both yields. A steepening-only scenario would miss most of Friday\u2019s move.",
+      "uncertainty": "These are fitted daily par yields, not executable bond quotes or evidence of a particular cause.",
+      "alt": "Bars compare yield changes from November 25 to 27: two-year plus eight basis points and ten-year plus nine."
+    },
+    {
+      "category": "U.S. economy",
+      "title": "Initial jobless claims fell to 189,000 ahead of payrolls week",
+      "slug": "initial-claims",
+      "credit": "U.S. Department of Labor \u00b7 Nov 25, 2026",
+      "url": "https://www.dol.gov/sites/dolgov/files/OPA/newsreleases/ui-claims/20261732.pdf",
+      "facts": "The Labor Department\u2019s November 25 release put seasonally adjusted initial claims at 189,000 for the week ended November 21, down from a revised 202,000. The four-week average fell by 1,500 to 196,000.",
+      "inference": "Use claims as a layoff indicator going into Friday\u2019s jobs report. Keep a separate hiring measure in a payroll nowcast: fewer benefit filings need not mean faster hiring.",
+      "uncertainty": "The latest week is preliminary; seasonal adjustment and subsequent revisions can change the signal.",
+      "alt": "Bars compare seasonally adjusted initial claims, 202,000 for November 14 revised and 189,000 for November 21 preliminary."
+    },
+    {
+      "category": "Major business / energy",
+      "title": "OPEC+ enters its meeting with a first-quarter output rollover under discussion",
+      "slug": "opec-targets",
+      "credit": "Reuters \u00b7 Nov 29, 2026 \u00b7 08:28 UTC",
+      "url": "https://www.reuters.com/business/energy/opec-set-keep-oil-output-unchanged-iran-war-capacity-rifts-persist-2026-11-29/",
+      "facts": "Reuters reported Sunday that sources expected OPEC+ to keep first-quarter 2027 production targets unchanged, amid disagreement over capacity estimates. Meetings were expected to begin at 7:00 a.m. CST, after this edition\u2019s cutoff.",
+      "inference": "Keep the quota announcement and actual exports as separate inputs when stress-testing energy costs or XLE exposure. A rollover need not mean unchanged supply.",
+      "uncertainty": "The proposal was unconfirmed at cutoff. Neither a final decision nor a price response is assumed.",
+      "alt": "Timeline separates Reuters\u2019 08:28 UTC report about a potential target rollover from the expected 13:00 UTC meeting; the decision was unconfirmed at cutoff."
+    }
+  ],
+  "factors": {
+    "end": "2026-11-27",
+    "previous": "2026-11-25",
+    "target_start": "2026-10-30",
+    "verified_actual_start": null,
+    "basis": "split adjusted close excluding distributions; no data disseminated",
+    "reason": "comparable common closes, corporate actions and redistribution rights not jointly verified"
+  },
+  "charts": {
+    "reward_gain_percent": [
+      33,
+      55
+    ],
+    "yield_change_bp": [
+      8,
+      9
+    ],
+    "initial_claims": [
+      202000,
+      189000
+    ]
+  }
+}
