@@ -1,0 +1,51 @@
+{
+  "cutoff": "December 2, 2026, 6:34 a.m. CST (12:34 UTC). Times below are Chicago time.",
+  "stories": [
+    {
+      "source": "https://www.aboutamazon.com/news/aws/aws-trainium3sr-ai-inference-chip",
+      "caption": "Amazon \u00b7 Dec 1",
+      "fact": "AWS introduced Trainium3SR, pairing Trainium3 with an SRAM-based chip for inference. Amazon reports up to 2,200 output tokens per second for its Ergo model on the combined system.",
+      "file": "2026-12-02-trainium.png",
+      "alt": "Prefill reads the prompt; decode generates output token by token."
+    },
+    {
+      "source": "https://arxiv.org/abs/2612.02302",
+      "caption": "Henry Zhang \u00b7 arXiv, Dec 1",
+      "fact": "In a preregistered study, a rule buying the lower band of a rising regression channel passed nine discovery checks, then lost 22 basis points per session in validation.",
+      "file": "2026-12-02-holdout.png",
+      "alt": "Discovery: nine checks passed. Validation: loss of 22 basis points per session."
+    },
+    {
+      "source": "https://press.spglobal.com/2026-12-01-Rocket-Companies-Set-to-Join-S-P-500",
+      "caption": "S&P Dow Jones Indices \u00b7 Dec 1",
+      "fact": "S&P DJI announced that Rocket Companies (RKT) will replace Bio-Techne (TECH) before the Friday, December 4 open.",
+      "file": "2026-12-02-index-switch.png",
+      "alt": "December 4 before open: Rocket enters the index and Bio-Techne leaves."
+    },
+    {
+      "source": "https://www.bls.gov/news.Release/jolts.htm",
+      "caption": "Bureau of Labor Statistics \u00b7 Dec 1",
+      "fact": "At 9:00 a.m. CST December 1, BLS reported little change in October openings (7.7 million), hires (5.4 million) or separations (5.2 million). Openings are measured on the last business day; hires and separations span the month.",
+      "file": "2026-12-02-labor-flows.png",
+      "alt": "End-of-month openings: 7.7 million; monthly hires and separations: 5.4 and 5.2 million."
+    },
+    {
+      "source": "https://www.berkshirehathaway.com/news/dec0126.pdf",
+      "caption": "Berkshire Hathaway \u00b7 Dec 1",
+      "fact": "Berkshire announced the death of Warren Buffett, its chairman emeritus, on December 1. Its statement included a tribute from Greg Abel, already chief executive.",
+      "file": "2026-12-02-berkshire.png",
+      "alt": "Leadership roles at the announcement: Buffett, chairman emeritus; Abel, chief executive."
+    }
+  ],
+  "factor_panel": {
+    "end": "2026-12-01",
+    "previous": "2026-11-30",
+    "target": "2026-11-03",
+    "actual_start": null,
+    "reason": "Verified comparable publication-cleared closes unavailable"
+  },
+  "dashboard": {
+    "VIX_close": 19.26,
+    "SOFR_Nov30_pct": 4.03
+  }
+}
