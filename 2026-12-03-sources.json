@@ -1,0 +1,51 @@
+{
+  "cutoff": "December 3, 2026, 7:24 a.m. CST (13:24 UTC). Times below are Chicago time.",
+  "stories": [
+    {
+      "source": "https://aws.amazon.com/blogs/aws/aws-helps-agents-do-more-with-your-data/",
+      "caption": "AWS \u00b7 Dec 2",
+      "fact": "AWS announced context graphs across its database and analytics services. Agents inherit the user\u2019s data permissions, and results link back to source records.",
+      "file": "2026-12-03-context.png",
+      "alt": "Diagram: inherited permissions limit which records an agent can use; a source link lets a reviewer trace the answer."
+    },
+    {
+      "source": "https://arxiv.org/abs/2612.01403",
+      "caption": "Deep & Rachev \u00b7 arXiv \u00b7 Dec 1",
+      "fact": "A December 1 preprint shows that under specified impact-decay assumptions, a sufficient cost penalty removes sign changes in the model\u2019s basic trading schedules. Individual traders can still buy back shares.",
+      "file": "2026-12-03-impact.png",
+      "alt": "Two rows distinguish nonnegative model components from possible buybacks by individual traders."
+    },
+    {
+      "source": "https://www.wsj.com/finance/stocks/stock-futures-mixed-as-investors-await-huang-testimony-86de63a3",
+      "caption": "The Wall Street Journal \u00b7 Dec 3",
+      "fact": "In a report timestamped 3:59 a.m. CST, the Journal described Nasdaq futures as flat and S&P 500 futures as down 0.3% ahead of Nvidia CEO Jensen Huang\u2019s expected Senate appearance.",
+      "file": "2026-12-03-futures.png",
+      "alt": "Two rows show reported overnight directions: Nasdaq futures flat and S&P 500 futures down 0.3%."
+    },
+    {
+      "source": "https://mediacenter.adp.com/2026-12-02-ADP-National-Employment-Report-Private-Sector-Employment-Increased-by-76,000-Jobs-in-November",
+      "caption": "ADP \u00b7 November data released Dec 2",
+      "fact": "ADP estimated that private employers added 76,000 jobs in November: 73,000 in services and 3,000 in goods-producing industries.",
+      "file": "2026-12-03-payrolls.png",
+      "alt": "Zero-based bars compare November job gains: 73,000 in services and 3,000 in goods."
+    },
+    {
+      "source": "https://www.sec.gov/Archives/edgar/data/1108524/000110852426000258/crm-q3fy27xexhibit991.htm",
+      "caption": "Salesforce \u00b7 SEC exhibit \u00b7 Dec 2",
+      "fact": "Salesforce reported $11.6 billion in revenue for the quarter ended October 31, including $470 million from Informatica. Operating cash flow fell to $1.6 billion.",
+      "file": "2026-12-03-salesforce.png",
+      "alt": "Two rows compare year-over-year changes for fiscal Q3: revenue up 13%, operating cash flow down 29%."
+    }
+  ],
+  "factor_panel": {
+    "end": "2026-12-02",
+    "previous": "2026-12-01",
+    "target": "2026-11-04",
+    "actual_start": null,
+    "reason": "Verified comparable publication-cleared closes unavailable"
+  },
+  "dashboard": {
+    "VIX_Dec2_close": 18.38,
+    "SOFR_Dec2_pct": 3.99
+  }
+}
