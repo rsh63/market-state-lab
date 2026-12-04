@@ -1,0 +1,51 @@
+{
+  "cutoff": "December 4, 2026, 6:27 a.m. CST (12:27 UTC). Times below are Chicago time.",
+  "stories": [
+    {
+      "source": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-bedrock-gateway-smart-routing-gated-preview/",
+      "caption": "AWS \u00b7 Dec 1, 2026",
+      "fact": "AWS opened a gated preview of Bedrock Gateway and smart routing. Teams can run the router in shadow mode to see which model it would choose and estimate costs before switching production traffic.",
+      "file": "2026-12-04-routing.png",
+      "alt": "Two-stage schematic: shadow mode observes model selections; evaluation compares quality, latency and cost."
+    },
+    {
+      "source": "https://www.sec.gov/rules-regulations/self-regulatory-organization-rulemaking/sr-phlx-2026-75",
+      "caption": "Nasdaq PHLX \u00b7 SEC filing \u00b7 Federal Register, Dec 3",
+      "fact": "A December 3 Federal Register notice details a PHLX fee change: monthly list fees for quoting and purge ports rise from $1,185 to $1,200 each. Volume discounts change for quoting ports; purge ports receive none.",
+      "file": "2026-12-04-ports.png",
+      "alt": "Two rows show the new monthly list fee of $1,200 for each type of port and distinguish their discount treatment."
+    },
+    {
+      "source": "https://www.marketwatch.com/livecoverage/stock-market-today-nasdaq-leads-dow-sp500-lower-ai-jitters-nvidia-slide-haung-testimony-jobs-data/card/s-p-500-futures-pare-losses-but-tech-lags-eqgoWfcTJbZejFc18bYh",
+      "caption": "MarketWatch \u00b7 Dec 4, 5:33 a.m. CST",
+      "fact": "At 5:33 a.m. CST, MarketWatch reported Nasdaq-100 futures down 1.8% and S&P 500 futures down 0.6%. The latter had pared a larger overnight decline.",
+      "file": "2026-12-04-futures.png",
+      "alt": "Two rows compare reported futures changes: Nasdaq-100 down 1.8% and S&P 500 down 0.6%."
+    },
+    {
+      "source": "https://oui.doleta.gov/press/2026/120326.pdf",
+      "caption": "U.S. Department of Labor \u00b7 Dec 3, 2026",
+      "fact": "Initial claims fell 10,000 to 181,000 in the week ended November 28. Continuing claims rose 44,000 to 1.73 million for the week ended November 21. Both series are seasonally adjusted.",
+      "file": "2026-12-04-claims.png",
+      "alt": "Zero-based bars show initial claims, in thousands: 191 for November 21 (revised) and 181 for November 28 (advance)."
+    },
+    {
+      "source": "https://ir.kroger.com/news/news-details/2026/Kroger-Reports-Third-Quarter-2026-Results-and-Updates-Guidance-for-2026/default.aspx",
+      "caption": "Kroger \u00b7 fiscal Q3 report \u00b7 Dec 3, 2026",
+      "fact": "Kroger raised its fiscal 2026 adjusted EPS range to $5.20\u2013$5.35 from $5.10\u2013$5.30, mainly because it expects a lower inventory-accounting charge. Its forecast for identical sales excluding fuel stayed at 0.2%\u20130.8%.",
+      "file": "2026-12-04-kroger.png",
+      "alt": "Two rows compare Kroger\u2019s revised adjusted EPS range with its unchanged ex-fuel identical-sales growth range."
+    }
+  ],
+  "factor_panel": {
+    "end": "2026-12-03",
+    "previous": "2026-12-02",
+    "target": "2026-11-05",
+    "actual_start": null,
+    "reason": "Verified comparable publication-cleared closes unavailable"
+  },
+  "dashboard": {
+    "VIX_Dec3_close": 18.46,
+    "SOFR_Dec2_pct": 3.99
+  }
+}
