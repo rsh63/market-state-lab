@@ -1,0 +1,51 @@
+{
+  "cutoff": "December 5, 2026, 6:33 a.m. CST (12:33 UTC). Times below are Chicago time.",
+  "stories": [
+    {
+      "source": "https://workspaceupdates.googleblog.com/2026/12/faster-more-accurate-real-time-speech-translation-in-Google-Meet-with-Gemini-4-Live-Translate.html",
+      "caption": "Google Workspace \u00b7 Dec 3",
+      "fact": "Google announced a rollout of Gemini 4 Live Translate for speech-to-speech translation in Meet on December 3.",
+      "file": "2026-12-05-speech.png",
+      "alt": "Evaluation schematic separates time to first translation from errors in figures, units and negations."
+    },
+    {
+      "source": "https://press.spglobal.com/2026-12-04-Cheniere-Energy-and-Roivant-Sciences-Set-to-Join-S-P-500-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600",
+      "caption": "S&P Dow Jones Indices \u00b7 Dec 4",
+      "fact": "S&P Dow Jones Indices named Cheniere Energy and Roivant Sciences to join the S&P 500 before the December 21 open. The announcement was made December 4.",
+      "file": "2026-12-05-rebalance.png",
+      "alt": "Two dates distinguish the December 4 announcement from the scheduled December 21 effective open for Cheniere and Roivant."
+    },
+    {
+      "source": "https://apnews.com/article/3bc4ddd96bd53fd0f3b81dafae86ad06",
+      "caption": "Associated Press \u00b7 Dec 4 close",
+      "fact": "At Friday\u2019s cash close, the S&P 500 was down 1.5% and the Nasdaq Composite down 2.4%. More S&P 500 members advanced than declined.",
+      "file": "2026-12-05-breadth.png",
+      "alt": "Friday cash-close changes: S&P 500 minus 1.5%; Nasdaq Composite minus 2.4%."
+    },
+    {
+      "source": "https://www.bls.gov/news.release/archives/empsit_12042026.pdf",
+      "caption": "Bureau of Labor Statistics \u00b7 Dec 4",
+      "fact": "At 7:30 a.m. CST Friday, BLS reported that November nonfarm payrolls fell by 6,000 and unemployment was 4.0%. It characterized payroll employment as essentially unchanged.",
+      "file": "2026-12-05-jobs.png",
+      "alt": "Two survey readings for November: establishment payrolls down 6,000 jobs; household unemployment rate 4.0%."
+    },
+    {
+      "source": "https://finance.yahoo.com/energy/articles/valero-completes-previously-announced-acquisition-133000853.html",
+      "caption": "Valero \u00b7 Oct 30 plan and Dec 4 closing",
+      "fact": "Valero announced December 4 that its subsidiary completed the acquisition of the former Houston refinery. Its October plan targeted restarting 165,000 barrels per day of throughput capacity by year-end 2027.",
+      "file": "2026-12-05-refinery.png",
+      "alt": "Two milestones: December 4 acquisition close and planned year-end 2027 restart of 165,000 barrels per day of capacity."
+    }
+  ],
+  "factor_panel": {
+    "end": "2026-12-04",
+    "previous": "2026-12-03",
+    "target": "2026-11-06",
+    "actual_start": null,
+    "reason": "Verified comparable publication-cleared closes unavailable"
+  },
+  "dashboard": {
+    "VIX_Dec4_close": 21.67,
+    "SOFR_Dec3_pct": 3.93
+  }
+}
