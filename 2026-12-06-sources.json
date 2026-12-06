@@ -1,0 +1,53 @@
+{
+  "cutoff": "December 6, 2026, 6:30 a.m. CST (12:30 UTC). Times below are Chicago time.",
+  "stories": [
+    {
+      "source": "https://blog.neurips.cc/2026/12/04/reflections-on-the-neurips-2026-main-track-review-process/",
+      "caption": "NeurIPS program chairs \u00b7 Dec 4, 2026",
+      "fact": "NeurIPS reported 30,709 valid main-track submissions, up from 21,575 last year. Its new review criteria distinguish work aimed at a real-world need from work demonstrating a novel concept.",
+      "file": "2026-12-06-neurips.png",
+      "alt": "Two bars compare valid NeurIPS main-track submissions: 21,575 in 2025 and 30,709 in 2026."
+    },
+    {
+      "source": "https://arxiv.org/abs/2612.02887",
+      "caption": "Che, Das, Lim & Sun \u00b7 arXiv preprint \u00b7 Dec 1, 2026",
+      "fact": "A December 1 preprint tested a note tied to the worse performer of the S&P 500 and Nasdaq-100. Adding 30 instrument prices narrowed model-consistent valuation bounds by 47\u201366% across four synthetic scenarios. A separate pricing-library test with \u00b15% tolerance narrowed the interval by 48%.",
+      "file": "2026-12-06-hedges.png",
+      "alt": "Two rows distinguish the 47\u201366% narrowing in four synthetic scenarios from 48% using a pricing library with price tolerances."
+    },
+    {
+      "source": "https://www.nasdaqtrader.com/TraderNews.aspx?id=ETA2026-77",
+      "caption": "Nasdaq Trader \u00b7 Dec 4, 2026",
+      "fact": "Nasdaq\u2019s Friday notice sets the start of 23-hour weekday equity trading for Sunday, December 6, at 9:00 p.m. ET (8:00 p.m. CST). The regular-session opening cross remains at 9:30 a.m. ET Monday.",
+      "file": "2026-12-06-nasdaq.png",
+      "alt": "Schedule card shows the planned Sunday 8:00 p.m. Chicago overnight opening and Monday 8:30 a.m. regular opening cross."
+    },
+    {
+      "source": "https://www.cmegroup.com/education/events/econoday/666976",
+      "caption": "University of Michigan / CME Econoday \u00b7 Dec 4, 2026",
+      "fact": "The December 4 preliminary survey put consumer sentiment at 55.7, up from November\u2019s final 51.5. Households\u2019 one-year inflation expectation fell from 3.7% to 3.5%.",
+      "file": "2026-12-06-sentiment.png",
+      "alt": "Zero-based bars show the Michigan sentiment index at 51.5 in final November data and 55.7 in preliminary December data."
+    },
+    {
+      "source": "https://www.veeva.com/resources/veeva-announces-fiscal-2027-third-quarter-results/",
+      "caption": "Veeva Systems \u00b7 fiscal Q3 2027 results \u00b7 Dec 3, 2026",
+      "fact": "Veeva said all 20 leading biopharma CRM decisions were complete. Fourteen companies committed to its platform; five were live in major markets. For the quarter ended October 31, subscription revenue rose 16% year over year to $792.2 million.",
+      "file": "2026-12-06-veeva.png",
+      "alt": "Two reported counts distinguish 14 top-20 customer commitments from five top-20 customers live in major markets; the counts are not additive."
+    }
+  ],
+  "factor_panel": {
+    "end": "2026-12-04",
+    "previous": "2026-12-03",
+    "target": "2026-11-06",
+    "actual_start": null,
+    "basis": "Split-adjusted close, excluding distributions; in-window splits once",
+    "source": "No common publication-cleared source verified; Alpha Vantage terms reviewed",
+    "reason": "Verified comparable publication-cleared closes unavailable"
+  },
+  "dashboard": {
+    "VIX_Dec4_close": 21.67,
+    "SOFR_Dec3_pct": 3.93
+  }
+}
