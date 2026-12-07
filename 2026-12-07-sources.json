@@ -1,0 +1,53 @@
+{
+  "cutoff": "December 7, 2026, 6:28 a.m. CST (12:28 UTC). Times below are Chicago time.",
+  "stories": [
+    {
+      "source": "https://www.minimax.io/blog/m4",
+      "caption": "MiniMax Research \u00b7 Dec 4, 2026",
+      "fact": "MiniMax describes M4 as a multimodal model with 2.74 trillion parameters, 66 billion active per token and a one-million-token context window.",
+      "file": "2026-12-07-m4.png",
+      "alt": "M4 specification card distinguishes 2.74 trillion total parameters from 66 billion active per token."
+    },
+    {
+      "source": "https://arxiv.org/abs/2612.04137",
+      "caption": "Rosaler et al. \u00b7 arXiv preprint \u00b7 Dec 2, 2026",
+      "fact": "Rosaler and colleagues trained an agent to choose active weights across 11 sector ETFs. They report better out-of-sample results than their cap-weighted and equal-weighted benchmarks and active mean\u2013variance comparators.",
+      "file": "2026-12-07-tilts.png",
+      "alt": "Conceptual card contrasts the benchmark portfolio with the active weights chosen by the agent."
+    },
+    {
+      "source": "https://www.investing.com/news/economy-news/sp-dow-futures-drift-as-investors-reassess-ai-trade-before-fed-meet-5070398",
+      "caption": "Reuters \u00b7 Dec 7, 2026 \u00b7 4:25 a.m. CST",
+      "fact": "At 4:25 a.m. CST, Reuters reported S&P 500 E-minis up 0.02% and Nasdaq-100 E-minis down 0.33%. That was a 0.35-percentage-point gap before the cash open.",
+      "file": "2026-12-07-futures.png",
+      "alt": "Morning futures snapshot shows S&P 500 E-minis up 0.02% and Nasdaq-100 E-minis down 0.33%."
+    },
+    {
+      "source": "https://www.federalreserve.gov/newsevents/2026-december.htm",
+      "caption": "Federal Reserve Board \u00b7 Dec 7 calendar / Nov 6 release",
+      "fact": "The Fed schedules G.19 consumer credit for 2:00 p.m. CST today. Its November 6 release put September credit growth at a 6.4% annual rate. The October result was not available at cutoff.",
+      "file": "2026-12-07-credit.png",
+      "alt": "Credit release card distinguishes September\u2019s 6.4% annualized growth from today\u2019s scheduled 2 p.m. CST update."
+    },
+    {
+      "source": "https://www.sec.gov/Archives/edgar/data/1685040/000162828026077530/exhibit991-brighthousepres.htm",
+      "caption": "Brighthouse Financial \u00b7 SEC exhibit \u00b7 Dec 7, 2026",
+      "fact": "Brighthouse said it terminated the agreement after the December 6 deadline. Its board cited, among other factors, the lack of binding commitments to finance the deal beyond that date.",
+      "file": "2026-12-07-brighthouse.png",
+      "alt": "Timeline shows the December 6 outside date and Brighthouse\u2019s December 7 termination announcement."
+    }
+  ],
+  "factor_panel": {
+    "end": "2026-12-04",
+    "previous": "2026-12-03",
+    "target": "2026-11-06",
+    "actual_start": null,
+    "basis": "Split-adjusted close, excluding distributions; in-window splits once",
+    "source": "No common publication-cleared source verified; Alpha Vantage terms reviewed",
+    "reason": "Verified comparable publication-cleared closes unavailable"
+  },
+  "dashboard": {
+    "VIX_Dec4_close": 21.67,
+    "SOFR_Dec3_pct": 3.93
+  }
+}
