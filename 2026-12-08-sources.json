@@ -1,0 +1,53 @@
+{
+  "cutoff": "December 8, 2026, 6:28 a.m. CST (12:28 UTC). Times below are Chicago time.",
+  "stories": [
+    {
+      "source": "https://www.prnewswire.com/news-releases/fal-launches-alibabas-happywan-ai-video-model-302959545.html",
+      "caption": "Source: fal launch announcement \u00b7 7 Dec 2026",
+      "fact": "On December 7, fal made Alibaba\u2019s HappyWan video model available. The provider says one generation can use up to 70 references and run up to 45 seconds.",
+      "file": "2026-12-08-happywan.png",
+      "alt": "Diagram pairs up to 70 input references with a maximum single-pass output of 45 seconds."
+    },
+    {
+      "source": "https://arxiv.org/abs/2612.07502",
+      "caption": "Source: De Backer et al. \u00b7 arXiv preprint \u00b7 4 Dec 2026",
+      "fact": "A December 4 preprint tests 612 option pricing curves across 49 assets. Beyond 200 days to expiry, its quantum-walk model fits better than the authors\u2019 classical counterpart in 67.72% of cases. The authors find little improvement at shorter maturities.",
+      "file": "2026-12-08-option-fit.png",
+      "alt": "Two maturity groups contrast little short-end improvement with a better fit in 67.72% of cases beyond 200 days."
+    },
+    {
+      "source": "https://www.reuters.com/business/wall-street-extends-day-faces-test-overnight-liquidity-2026-12-07/",
+      "caption": "Source: Cboe figures reported by Reuters \u00b7 7 Dec 2026",
+      "fact": "Cboe reported about 33.1 million shares traded in roughly 132,000 transactions on EDGX during its first overnight U.S. equities session, ending December 7.",
+      "file": "2026-12-08-edgx.png",
+      "alt": "Two counters show about 33.1 million shares and 132,000 trades in EDGX\u2019s first overnight session."
+    },
+    {
+      "source": "https://www.newyorkfed.org/newsevents/news/research/2026/20261207",
+      "caption": "Source: New York Fed \u00b7 November survey \u00b7 7 Dec 2026",
+      "fact": "The New York Fed\u2019s November survey, released December 7, put median expected inflation at 3.5% over one year, down 0.4 percentage point; 3.2% over three years, down 0.1 point; and 3.0% over five years, unchanged.",
+      "file": "2026-12-08-inflation.png",
+      "alt": "Grouped bars from zero compare October and November inflation expectations at one, three and five years."
+    },
+    {
+      "source": "https://www.rwc.com/sites/default/files/media-file-public/2026%2012%2007%20Scheme%20has%20become%20effective.pdf",
+      "caption": "Source: Reliance Worldwide \u00b7 scheme notice \u00b7 7 Dec 2026",
+      "fact": "Reliance Worldwide said the Brookfield acquisition scheme became legally effective December 7. The record date is December 9 at 7 p.m. Melbourne time; implementation and US$3.38 per share in cash are expected December 18.",
+      "file": "2026-12-08-reliance.png",
+      "alt": "A timeline separates December 7 legal effectiveness, December 9 record date and December 18 expected implementation."
+    }
+  ],
+  "factor_panel": {
+    "end": "2026-12-07",
+    "previous": "2026-12-04",
+    "target": "2026-11-09",
+    "actual_start": null,
+    "basis": "Split-adjusted close, excluding distributions; in-window splits once",
+    "source": "No common publication-cleared source verified; Alpha Vantage terms reviewed",
+    "reason": "Verified comparable publication-cleared closes unavailable"
+  },
+  "dashboard": {
+    "VIX_Dec7_close": 23.26,
+    "SOFR_Dec4_pct": 3.91
+  }
+}
