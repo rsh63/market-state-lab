@@ -1,0 +1,53 @@
+{
+  "cutoff": "December 9, 2026, 6:28 a.m. CST (12:28 UTC). Times below are Chicago time.",
+  "stories": [
+    {
+      "source": "https://docs.cohere.com/v2/changelog/transcribe-2",
+      "caption": "Source: Cohere release notes \u00b7 7 Dec 2026",
+      "fact": "Cohere released Transcribe 2 and Transcribe 2 Nano on December 7. The larger model has two billion parameters; Nano has 450 million.",
+      "file": "2026-12-09-cohere.png",
+      "alt": "Two bars compare Transcribe 2 at 2,000 million parameters with Nano at 450 million."
+    },
+    {
+      "source": "https://arxiv.org/abs/2612.12087",
+      "caption": "Source: Cheung et al. \u00b7 arXiv preprint \u00b7 7 Dec 2026",
+      "fact": "A December 7 preprint updates two estimates as the order book changes: when a passive order will fill and whether the price will move against the trader afterward. Across four neural encoders, none led on both objectives.",
+      "file": "2026-12-09-fill-risk.png",
+      "alt": "Conceptual diagram distinguishes time to fill from adverse price movement following a fill."
+    },
+    {
+      "source": "https://www.reuters.com/business/us-stock-futures-edge-down-after-recovery-fed-focus-2026-12-09/",
+      "caption": "Source: Reuters \u00b7 9 Dec 2026 \u00b7 5:45 a.m. CST",
+      "fact": "At 5:45 a.m. CST, Reuters reported Nasdaq-100 E-minis down 0.98% and S&P 500 E-minis down 0.54%. Nasdaq futures underperformed by 0.44 percentage point.",
+      "file": "2026-12-09-futures.png",
+      "alt": "Signed figures show Nasdaq-100 E-minis down 0.98% and S&P 500 E-minis down 0.54% at 5:45 a.m. CST."
+    },
+    {
+      "source": "https://www.bls.gov/news.release/archives/prod2_12082026.htm",
+      "caption": "Source: Bureau of Labor Statistics \u00b7 8 Dec 2026",
+      "fact": "BLS revised third-quarter nonfarm business productivity growth from 3.6% to 4.9% annualized. Unit labor costs fell at a 2.0% annualized rate.",
+      "file": "2026-12-09-productivity.png",
+      "alt": "Bars from zero show initial and revised annualized Q3 productivity growth of 3.6% and 4.9%."
+    },
+    {
+      "source": "https://news.samsung.com/global/samsung-electronics-to-acquire-modexus-solutions-expanding-ai-data-center-cooling-solutions-for-future-growth",
+      "caption": "Source: Samsung Global Newsroom \u00b7 9 Dec 2026, Korea",
+      "fact": "Samsung announced a definitive agreement to acquire cooling equipment supplier Modexus at approximately $14.5 billion in equity value. It expects to close in mid-2027.",
+      "file": "2026-12-09-cooling.png",
+      "alt": "Deal timeline separates the signed agreement from the conditional mid-2027 closing target."
+    }
+  ],
+  "factor_panel": {
+    "end": "2026-12-08",
+    "previous": "2026-12-07",
+    "target": "2026-11-10",
+    "actual_start": null,
+    "basis": "Split-adjusted close, excluding distributions; in-window splits once",
+    "source": "No common publication-cleared source verified; Alpha Vantage terms reviewed",
+    "reason": "Verified comparable publication-cleared closes unavailable"
+  },
+  "dashboard": {
+    "VIX_Dec8_close": 21.83,
+    "SOFR_Dec7_pct": 3.91
+  }
+}
