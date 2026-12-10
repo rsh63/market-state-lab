@@ -1,0 +1,53 @@
+{
+  "cutoff": "December 10, 2026, 6:34 a.m. CST (12:34 UTC). Times below are Chicago time.",
+  "stories": [
+    {
+      "source": "https://allenai.org/blog/specter3",
+      "caption": "Source: Ai2 \u00b7 December 8, 2026",
+      "fact": "On December 8, Ai2 released SPECTER3, a family of embedding models for scientific papers and patents, alongside SPECTER-Bench for evaluating retrieval.",
+      "file": "2026-12-10-specter3.png",
+      "alt": "Diagram pairing SPECTER3 with document retrieval and SPECTER-Bench with retrieval evaluation."
+    },
+    {
+      "source": "https://arxiv.org/abs/2612.12578",
+      "caption": "Source: Wang et al. \u00b7 arXiv v1 \u00b7 December 8, 2026",
+      "fact": "A December 8 preprint separates which stocks to overweight from how far to depart from equal weights. The authors report higher out-of-sample Sharpe ratios than equal weight and four comparison methods on CSI 300 and S&P 500 tests.",
+      "file": "2026-12-10-governed-tilts.png",
+      "alt": "Two rows distinguish tilt direction, which names to overweight, from tilt intensity, how far weights depart from equal weight."
+    },
+    {
+      "source": "https://za.investing.com/news/economy-news/wall-st-futures-drop-as-nvidia-warning-hawkish-fed-sap-sentiment-4621571",
+      "caption": "Source: Reuters \u00b7 December 10, 2026 \u00b7 4:07 a.m. CST",
+      "fact": "At 4:07 a.m. CST, Reuters reported Nasdaq-100 E-minis down 1.11% and S&P 500 E-minis down 0.68%. Nasdaq futures trailed by 0.43 percentage point in that snapshot.",
+      "file": "2026-12-10-pre-cpi-futures.png",
+      "alt": "Timestamped table showing Nasdaq-100 E-minis down 1.11% and S&P 500 E-minis down 0.68%."
+    },
+    {
+      "source": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+      "caption": "Source: Federal Reserve \u00b7 December 9, 2026",
+      "fact": "On December 9, the FOMC raised the federal funds target range by a quarter point to 4.00%\u20134.25% and said it would maintain ample reserves.",
+      "file": "2026-12-10-fed-target.png",
+      "alt": "Before-and-after table showing the federal funds target range rising from 3.75%\u20134.00% to 4.00%\u20134.25%."
+    },
+    {
+      "source": "https://www.sec.gov/Archives/edgar/data/796343/000079634326000177/adbeex991q426.htm",
+      "caption": "Source: Adobe earnings release \u00b7 December 9, 2026",
+      "fact": "Adobe reported December 9 that revenue rose 11% year over year to $6.87 billion in the quarter ended November 27. Creative & Marketing Professionals generated $4.70 billion in subscription revenue; Business Professionals & Consumers generated $1.95 billion.",
+      "file": "2026-12-10-adobe-subscriptions.png",
+      "alt": "Zero-based bars compare Adobe quarterly subscription revenue: $4.70 billion for Creative & Marketing Professionals and $1.95 billion for Business Professionals & Consumers."
+    }
+  ],
+  "factor_panel": {
+    "end": "2026-12-09",
+    "previous": "2026-12-08",
+    "target": "2026-11-11",
+    "actual_start": null,
+    "basis": "Split-adjusted close, excluding distributions; in-window splits once",
+    "source": "No common publication-cleared source verified; Alpha Vantage terms reviewed",
+    "reason": "Verified comparable publication-cleared closes unavailable"
+  },
+  "dashboard": {
+    "VIX_Dec9_close": 20.73,
+    "SOFR_Dec8_pct": 3.91
+  }
+}
