@@ -1,0 +1,53 @@
+{
+  "cutoff": "December 11, 2026, 6:30 a.m. CST (12:30 UTC). Times below are Chicago time.",
+  "stories": [
+    {
+      "source": "https://bfl.ai/blog/black-forest-labs-acquires-mimic-robotics",
+      "caption": "Black Forest Labs \u00b7 December 10, 2026",
+      "fact": "Black Forest Labs announced its acquisition of mimic robotics on December 10. The team brings video-action models, dexterous hands and wearable data collectors into a dedicated robotics division.",
+      "file": "2026-12-11-robot-learning.png",
+      "alt": "Two rows pair mimic\u2019s video-action models with robotic hands and wearable devices with training data collection."
+    },
+    {
+      "source": "https://arxiv.org/abs/2612.09851",
+      "caption": "Nilay Tiwari \u00b7 arXiv \u00b7 December 6, 2026",
+      "fact": "A December 6 preprint tests GRPO, which standardizes rewards within each order. In a simulated execution benchmark, training raised total risk-adjusted cost 12.7% versus an unbiased estimator without price noise. With price noise the difference shrank to 2.1% and was not statistically significant.",
+      "file": "2026-12-11-order-weighting.png",
+      "alt": "Two rows show simulated excess cost versus RLOO: 12.7% without price noise and 2.1% with noise, statistically inconclusive."
+    },
+    {
+      "source": "https://www.reuters.com/business/us-stock-futures-inch-lower-after-ai-rate-hike-bets-drive-selloff-2026-12-11/",
+      "caption": "Reuters \u00b7 December 11, 2026 \u00b7 4:07 a.m. CST",
+      "fact": "At 4:07 a.m. CST Friday, S&P 500 E-minis were down 0.43% and Nasdaq-100 E-minis were down 0.48%, after Thursday\u2019s equity selloff.",
+      "file": "2026-12-11-friday-futures.png",
+      "alt": "S&P 500 E-minis down 0.43% and Nasdaq-100 E-minis down 0.48% at 4:07 a.m. CST."
+    },
+    {
+      "source": "https://www.bls.gov/news.release/archives/cpi_12102026.htm",
+      "caption": "Bureau of Labor Statistics \u00b7 December 10, 2026",
+      "fact": "November CPI fell 0.1% month over month, seasonally adjusted, while CPI excluding food and energy rose 0.2%. Gasoline fell 8.6%, the largest contributor to the headline decline. Headline inflation was 3.7% year over year.",
+      "file": "2026-12-11-november-cpi.png",
+      "alt": "November seasonally adjusted monthly CPI: headline minus 0.1%; excluding food and energy plus 0.2%."
+    },
+    {
+      "source": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000181/costex9918-k121026.htm",
+      "caption": "Costco \u00b7 December 10, 2026",
+      "fact": "Costco reported net sales of $74.36 billion for the 12 weeks ended November 22, up from $65.98 billion a year earlier. The company released the figures December 10.",
+      "file": "2026-12-11-costco-sales.png",
+      "alt": "Zero-based bars compare Costco net sales in fiscal first quarters: 65.98 billion in FY2026 and 74.36 billion in FY2027."
+    }
+  ],
+  "factor_panel": {
+    "end": "2026-12-10",
+    "previous": "2026-12-09",
+    "target": "2026-11-12",
+    "actual_start": null,
+    "basis": "Split-adjusted close, excluding distributions; in-window splits once",
+    "source": "No common publication-cleared source verified; Alpha Vantage terms reviewed",
+    "reason": "Verified comparable publication-cleared closes unavailable"
+  },
+  "dashboard": {
+    "VIX_Dec10_approx": 26,
+    "SOFR_Dec9_pct": 3.91
+  }
+}

@@ -2,7 +2,7 @@
 
 **Five verified market signals—plus volatility, execution-risk, factor, and MATLAB-system implications before the U.S. open.**
 
-[Subscribe by email](https://market-state-lab.ghost.io/?utm_source=github&utm_medium=repository&utm_campaign=qmb_growth#/portal/signup) · [Read on LinkedIn](https://www.linkedin.com/newsletters/market-state-lab-7492957414569324544/) · [Latest GitHub companion](2026-12-10.md)
+[Subscribe by email](https://market-state-lab.ghost.io/?utm_source=github&utm_medium=repository&utm_campaign=qmb_growth#/portal/signup) · [Read on LinkedIn](https://www.linkedin.com/newsletters/market-state-lab-7492957414569324544/) · [Latest GitHub companion](2026-12-11.md)
 
 Market State Lab publishes the free **Quant Market Brief** for quantitative traders, MATLAB users, and market practitioners. Each edition separates facts, inference, and uncertainty across exactly five developments, then translates them into a market-state dashboard, execution controls, model-hygiene reminders, and one testable research question.
 
@@ -10,7 +10,7 @@ Market State Lab publishes the free **Quant Market Brief** for quantitative trad
 
 ## Start here
 
-- **Latest:** [Quant Market Brief — December 10, 2026](2026-12-10.md)
+- **Latest:** [Quant Market Brief — December 11, 2026](2026-12-11.md)
 - **Practical resource:** [MATLAB Event-Risk and Execution Checklist](MATLAB_EVENT_RISK_EXECUTION_CHECKLIST.md)
 - **Methodology:** [Source and evidence standards](METHODOLOGY.md)
 - **MATLAB example:** [`marketStateScore.m`](marketStateScore.m)
@@ -56,7 +56,7 @@ This publication is for research and education—not individualized financial ad
 
 ### December 2026
 
-[December 10](2026-12-10.md) · [December 9](2026-12-09.md) · [December 8](2026-12-08.md) · [December 7](2026-12-07.md) · [December 6](2026-12-06.md) · [December 5](2026-12-05.md) · [December 4](2026-12-04.md) · [December 3](2026-12-03.md) · [December 2](2026-12-02.md) · [December 1](2026-12-01.md)
+[December 11](2026-12-11.md) · [December 10](2026-12-10.md) · [December 9](2026-12-09.md) · [December 8](2026-12-08.md) · [December 7](2026-12-07.md) · [December 6](2026-12-06.md) · [December 5](2026-12-05.md) · [December 4](2026-12-04.md) · [December 3](2026-12-03.md) · [December 2](2026-12-02.md) · [December 1](2026-12-01.md)
 
 ### November 2026
 
