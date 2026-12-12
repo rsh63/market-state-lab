@@ -1,0 +1,53 @@
+{
+  "cutoff": "December 12, 2026, 6:31 a.m. CST (12:31 UTC). Times below are Chicago time.",
+  "stories": [
+    {
+      "source": "https://grafana.com/press/2026/12/10/grafana-labs-introduces-specialized-open-weight-and-decision-models/",
+      "caption": "Grafana Labs \u00b7 December 10, 2026",
+      "fact": "Grafana introduced O11y-1 Flash for observability work and Gavel-1 to evaluate whether an agent conversation fulfilled the user\u2019s request.",
+      "file": "2026-12-12-grafana.png",
+      "alt": "Two rows distinguish O11y-1 Flash, which writes queries, from Gavel-1, which evaluates agent conversations."
+    },
+    {
+      "source": "https://nasdaqinc.gcs-web.com/news-releases/news-release-details/nasdaq-announces-annual-reconstitution-nasdaq-100-indexr",
+      "caption": "Nasdaq \u00b7 December 11, 2026",
+      "fact": "Nasdaq\u2019s December 11 annual reconstitution notice lists Anthropic, General Motors, Hilton, Kimberly-Clark and Medline as additions effective before the December 21 open.",
+      "file": "2026-12-12-ndx-calendar.png",
+      "alt": "Timeline: Nasdaq announced the roster December 11; membership changes before the December 21 open."
+    },
+    {
+      "source": "https://apnews.com/article/33be69a04075b597a0b49321d8698ea1",
+      "caption": "Associated Press \u00b7 December 11, 2026 close",
+      "fact": "At Friday\u2019s close, the Nasdaq Composite gained 1.1%, the S&P 500 rose 0.3% and the Dow fell 0.3%. The S&P gain recovered only a fraction of Thursday\u2019s 2.9% loss.",
+      "file": "2026-12-12-friday-close.png",
+      "alt": "Friday close: Nasdaq Composite up 1.1% versus S&P 500 up 0.3%."
+    },
+    {
+      "source": "https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202611.pdf",
+      "caption": "U.S. Treasury \u00b7 November statement \u00b7 December 10, 2026",
+      "fact": "The October\u2013November federal deficit was about $587 billion, up $129 billion from the year-earlier period. Some November payments moved into October because November 1 fell on a nonbusiness day.",
+      "file": "2026-12-12-budget.png",
+      "alt": "Zero-based bars show the October\u2013November federal deficit: about 458 billion dollars in FY2026 and 587 billion in FY2027."
+    },
+    {
+      "source": "https://sunpharma.com/wp-content/uploads/2026/12/Sun-Pharma-Press-Release-Organon-Closure-of-Acquisition-Dec-11-2026.pdf",
+      "caption": "Sun Pharma \u00b7 December 11, 2026",
+      "fact": "Sun Pharma confirmed December 11 that Organon is now a wholly owned subsidiary. The combined business includes Organon\u2019s women\u2019s health portfolio.",
+      "file": "2026-12-12-organon.png",
+      "alt": "Deal milestones: Organon shareholders approved July 23; Sun Pharma confirmed completion December 11."
+    }
+  ],
+  "factor_panel": {
+    "end": "2026-12-11",
+    "previous": "2026-12-10",
+    "target": "2026-11-13",
+    "actual_start": null,
+    "basis": "Split-adjusted close, excluding distributions; in-window splits once",
+    "source": "No common publication-cleared source verified; Alpha Vantage terms reviewed",
+    "reason": "Verified comparable publication-cleared closes unavailable"
+  },
+  "dashboard": {
+    "VIX_Dec11_approx": 23,
+    "SOFR_Dec10_pct": 4.15
+  }
+}
