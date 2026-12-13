@@ -1,0 +1,53 @@
+{
+  "cutoff": "December 13, 2026, 6:30 a.m. CST (12:30 UTC). Times below are Chicago time.",
+  "stories": [
+    {
+      "source": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+      "caption": "Google \u00b7 December 10, 2026",
+      "fact": "On December 10, Google released Gemini Transcribe Live 1 for streaming speech and Transcribe 1 for recorded audio. Both support up to 1,000 custom terms.",
+      "file": "2026-12-13-transcribe.png",
+      "alt": "Two rows pair Gemini Transcribe Live 1 with streaming audio and Transcribe 1 with recorded audio."
+    },
+    {
+      "source": "https://arxiv.org/abs/2612.12087",
+      "caption": "Cheung et al. \u00b7 arXiv preprint \u00b7 December 7, 2026",
+      "fact": "A December 7 preprint compared four models that forecast fill timing and the risk of a subsequent adverse price move. No model led on both tasks; adverse-selection results depended on how long after the fill prices were measured.",
+      "file": "2026-12-13-fill-risk.png",
+      "alt": "Two evaluation targets for a resting order: time until execution and the side-adjusted price change after execution."
+    },
+    {
+      "source": "https://www.sec.gov/files/rules/sro/cboe/2026/34-107027.pdf",
+      "caption": "SEC Release 34-107027 \u00b7 Federal Register, December 7, 2026",
+      "fact": "A December 7 Federal Register notice details Cboe\u2019s authority to add Tuesday and Thursday expirations for certain ETFs and Monday and Wednesday expirations for a second qualifying group. The SEC waived the operative delay.",
+      "file": "2026-12-13-etf-expiries.png",
+      "alt": "Tier 1 adds Tuesday and Thursday expirations; the new Tier 2 permits Monday and Wednesday expirations for eligible ETFs."
+    },
+    {
+      "source": "https://www.dol.gov/ui/data.pdf?release=20261210",
+      "caption": "U.S. Department of Labor \u00b7 December 10, 2026",
+      "fact": "Initial claims rose 12,000 to 193,000 in the week ended December 5. The four-week average fell 2,250 to 191,750. The Labor Department released the seasonally adjusted figures December 10 at 7:30 a.m. CST.",
+      "file": "2026-12-13-claims.png",
+      "alt": "Initial claims rose from 181,000 to 193,000 while the four-week average fell from 194,000 to 191,750."
+    },
+    {
+      "source": "https://corporate.lululemon.com/newsroom/press-releases/2026/12-08-2026-210549350",
+      "caption": "lululemon \u00b7 fiscal Q3 results \u00b7 December 8, 2026",
+      "fact": "On December 8, lululemon said it intends to stop selling footwear in the first half of 2027. It expects roughly $30 million\u2013$35 million of inventory, impairment and severance charges in fiscal Q4.",
+      "file": "2026-12-13-footwear.png",
+      "alt": "Timeline shows estimated fiscal Q4 2026 exit charges of $30 million\u2013$35 million and planned end of footwear sales in H1 2027."
+    }
+  ],
+  "factor_panel": {
+    "end": "2026-12-11",
+    "previous": "2026-12-10",
+    "target": "2026-11-13",
+    "actual_start": null,
+    "basis": "Split-adjusted close, excluding distributions; in-window splits once",
+    "source": "No common publication-cleared source verified; Alpha Vantage terms reviewed",
+    "reason": "Verified comparable publication-cleared closes unavailable"
+  },
+  "dashboard": {
+    "VIX_Dec11_approx": 23,
+    "SOFR_Dec10_pct": 4.15
+  }
+}
