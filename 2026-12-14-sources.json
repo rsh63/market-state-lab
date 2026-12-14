@@ -1,0 +1,53 @@
+{
+  "cutoff": "December 14, 2026, 6:27 a.m. CST (12:27 UTC). Times below are Chicago time.",
+  "stories": [
+    {
+      "source": "https://help.openai.com/en/articles/9624314-model-release-notes",
+      "caption": "OpenAI \u00b7 release notes \u00b7 December 11, 2026",
+      "fact": "OpenAI released GPT-6.3 Astra in its API on December 11 for work including coding, analysis and research. Its system card reports greater persistence when blocked than GPT-6.2 Astra.",
+      "file": "2026-12-14-astra.png",
+      "alt": "Model comparison: GPT-6.2 Astra is the baseline; GPT-6.3 Astra showed more persistence when blocked."
+    },
+    {
+      "source": "https://arxiv.org/abs/2612.14586",
+      "caption": "Hu et al. \u00b7 arXiv preprint \u00b7 December 9, 2026",
+      "fact": "Hu and coauthors model asset returns as a mixture of Gaussian distributions and exploit its mathematical structure to compute conditional value at risk and solve portfolio optimization problems. Their December 9 preprint includes numerical experiments.",
+      "file": "2026-12-14-mixtures.png",
+      "alt": "Conceptual sequence: fit a mixture to asset returns, then estimate expected tail loss under that fit."
+    },
+    {
+      "source": "https://www.reuters.com/business/us-stock-futures-muted-ai-stocks-steady-after-selloff-2026-12-14/",
+      "caption": "Reuters \u00b7 December 14, 2026 \u00b7 4:30 a.m. CST snapshot",
+      "fact": "At 4:30 a.m. CST, Reuters put S&P 500 E-minis up 0.19% and Nasdaq-100 E-minis down 0.08%. The 0.27 percentage-point gap is a historical premarket snapshot.",
+      "file": "2026-12-14-futures.png",
+      "alt": "At 4:30 a.m. CST S&P 500 futures were up 0.19% and Nasdaq-100 futures down 0.08%."
+    },
+    {
+      "source": "https://www.reuters.com/business/fed-policymakers-express-concerns-about-inflation-path-2026-12-11/",
+      "caption": "Reuters \u00b7 December 11, 2026",
+      "fact": "On December 11, Chicago Fed President Austan Goolsbee raised the possibility of a more aggressive response to inflation. Richmond Fed President Tom Barkin favored gradual adjustments. Both are incoming FOMC voters.",
+      "file": "2026-12-14-fed.png",
+      "alt": "Goolsbee allowed for a stronger response; Barkin favored gradual rate adjustments."
+    },
+    {
+      "source": "https://investors.bakerhughes.com/news/press-releases/news-details/2026/Baker-Hughes-Advances-Portfolio-Transformation-with-3-5-Billion-Agreement-to-Sell-Subsea--Surface-Pressure-Systems-Business-to-Expro/default.aspx",
+      "caption": "Baker Hughes \u00b7 agreement announced December 13, 2026",
+      "fact": "Baker Hughes agreed to sell its Subsea & Surface Pressure Systems business to Expro in a deal valued at about $3.5 billion. Cash consideration is about $1.925 billion, including $225 million payable after closing; the rest is Expro securities.",
+      "file": "2026-12-14-expro.png",
+      "alt": "Cash terms distinguish $1.7 billion payable at closing from $225 million payable after closing."
+    }
+  ],
+  "factor_panel": {
+    "end": "2026-12-11",
+    "previous": "2026-12-10",
+    "target": "2026-11-13",
+    "actual_start": null,
+    "basis": "Split-adjusted close, excluding distributions; in-window splits once",
+    "source": "No common publication-cleared source verified; Alpha Vantage terms reviewed",
+    "reason": "Verified comparable publication-cleared closes unavailable"
+  },
+  "dashboard": {
+    "VIX_Dec11_close": 23.25,
+    "SOFR_Dec10_pct": 4.15
+  }
+}
