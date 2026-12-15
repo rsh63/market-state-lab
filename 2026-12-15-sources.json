@@ -1,0 +1,53 @@
+{
+  "cutoff": "December 15, 2026, 6:36 a.m. CST (12:36 UTC). Times below are Chicago time.",
+  "stories": [
+    {
+      "source": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
+      "caption": "Google \u00b7 December 14, 2026",
+      "fact": "Google began rolling out its Gemini agent on December 14 in the U.S., Canada, Australia and South Korea. It can pull deadlines from email into Calendar and stage replies in Gmail.",
+      "file": "2026-12-15-gemini.png",
+      "alt": "Two examples of Gemini agent tasks: extracting deadlines into Calendar and preparing draft replies in Gmail."
+    },
+    {
+      "source": "https://arxiv.org/abs/2612.18365",
+      "caption": "Market Making and Informed Trading \u00b7 arXiv \u00b7 December 11, 2026",
+      "fact": "A December 11 preprint models a market maker trading against an informed counterparty. When quotes reveal the maker\u2019s signal, the counterparty can improve its estimate. In some modeled cases the maker is better off ignoring the signal.",
+      "file": "2026-12-15-quotes.png",
+      "alt": "Conceptual comparison: inventory-only quotes versus quotes that can reveal a private signal to a counterparty."
+    },
+    {
+      "source": "https://quotes.esignal.com/esignalprod/futures/indices.action",
+      "caption": "eSignal \u00b7 delayed December futures \u00b7 December 15, 2026",
+      "fact": "December S&P 500 E-minis were up 0.59% at 6:10:13 a.m. CST; Nasdaq-100 E-minis were up 0.69% at 6:10:12. Both were delayed last trades before the inflation release.",
+      "file": "2026-12-15-futures.png",
+      "alt": "Delayed December contract changes at approximately 6:10 a.m. CST: S&P 500 +0.59%, Nasdaq-100 +0.69%."
+    },
+    {
+      "source": "https://ustr.gov/sites/default/files/files/Press/Releases/2026/JS%20on%20Interim%20BTA%2012.14.2026.pdf",
+      "caption": "U.S.\u2013India joint statement \u00b7 December 14, 2026",
+      "fact": "The governments announced substantial conclusion of negotiations on an interim agreement on December 14. Their joint statement says domestic processes to prepare for signature and entry into force are next.",
+      "file": "2026-12-15-trade.png",
+      "alt": "Two stages: negotiations substantially concluded; domestic steps for signature and entry into force remain."
+    },
+    {
+      "source": "https://www.oracle.com/news/announcement/q2fy27-earnings-release-2026-12-14/",
+      "caption": "Oracle \u00b7 fiscal Q2 2027 release \u00b7 December 14, 2026",
+      "fact": "Oracle reported fiscal Q2 cloud revenue of $14.3 billion, up 80% year over year. Operating cash flow was $6.4 billion, but free cash flow was negative $24.4 billion. Oracle attributed the outflow to accelerated capital spending.",
+      "file": "2026-12-15-oracle.png",
+      "alt": "Fiscal Q2 2027 cash measures: operating cash flow positive $6.4 billion and free cash flow negative $24.4 billion."
+    }
+  ],
+  "factor_panel": {
+    "end": "2026-12-14",
+    "previous": "2026-12-11",
+    "target": "2026-11-16",
+    "actual_start": null,
+    "basis": "Split-adjusted close, excluding distributions; in-window splits once",
+    "source": "No common publication-cleared source verified; Alpha Vantage terms reviewed",
+    "reason": "Verified comparable publication-cleared closes unavailable"
+  },
+  "dashboard": {
+    "VIX_Dec14_close": 24.61,
+    "SOFR_Dec11_pct": 4.13
+  }
+}
