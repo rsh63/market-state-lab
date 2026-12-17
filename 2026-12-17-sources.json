@@ -1,0 +1,53 @@
+{
+  "cutoff": "December 17, 2026, 6:33 a.m. CST (12:33 UTC). Times below are Chicago time.",
+  "stories": [
+    {
+      "source": "https://www.anthropic.com/research/economic-index-data-release-december-2026",
+      "caption": "Anthropic \u00b7 December 15, 2026",
+      "fact": "Anthropic\u2019s December 15 release tracks usage through October. The most common 1% of tasks accounted for about 26% of conversations in October 2026, down from 32% two years earlier.",
+      "file": "2026-12-17-tasks.png",
+      "alt": "Conversation share for the most common 1% of tasks: about 32% in October 2024 and 26% in October 2026."
+    },
+    {
+      "source": "https://zga-arxiv.unionpdf.com/pdf/2612.21155",
+      "caption": "Yunfan Zhao \u00b7 December 13, 2026 preprint",
+      "fact": "A December 13 Treasury-futures research design compares order-level events with aggregate depth. Queue information added 0.0129 ticks per opportunity in its low-delay simulation, after entry fees but before exit, hedge, funding and inventory costs.",
+      "file": "2026-12-17-queue.png",
+      "alt": "Comparison of aggregate depth with individual order events used to infer queue position."
+    },
+    {
+      "source": "https://www.reuters.com/business/wall-st-futures-rise-chips-extend-rally-micron-results-awaited-2026-12-17/",
+      "caption": "Reuters \u00b7 December 17, 2026",
+      "fact": "At 5:35 a.m. CST, Nasdaq-100 E-minis were up 1.76%, S&P 500 E-minis 1.13% and Dow E-minis 0.45%. Reuters reported a second day of semiconductor strength following Wednesday\u2019s rally.",
+      "file": "2026-12-17-futures.png",
+      "alt": "Reported futures moves at 5:35 a.m. CST: Nasdaq-100 +1.76% and S&P 500 +1.13%."
+    },
+    {
+      "source": "https://www.census.gov/retail/marts/www/marts_current.pdf?release=20261216",
+      "caption": "U.S. Census Bureau \u00b7 December 16, 2026",
+      "fact": "At 7:30 a.m. CST December 16, Census reported November retail and food services sales of $748.7 billion, virtually unchanged from October (\u00b10.4%). October growth was revised from 0.2% to 0.3%.",
+      "file": "2026-12-17-sales.png",
+      "alt": "November sales were virtually unchanged, with \u00b10.4% uncertainty; October growth was revised from +0.2% to +0.3%."
+    },
+    {
+      "source": "https://investors.lennar.com/press-releases/2026/12-16-2026-213047809",
+      "caption": "Lennar \u00b7 December 16, 2026",
+      "fact": "Lennar reported 19,448 homes delivered in its fiscal quarter ended November 30, down 16% year over year. Quarter-end backlog stood at 13,363 homes valued at $4.7 billion.",
+      "file": "2026-12-17-lennar.png",
+      "alt": "Fiscal fourth-quarter deliveries of 19,448 homes compared with a quarter-end backlog of 13,363 homes; flow and stock labeled separately."
+    }
+  ],
+  "factor_panel": {
+    "end": "2026-12-16",
+    "previous": "2026-12-15",
+    "target": "2026-11-18",
+    "actual_start": null,
+    "basis": "Split-adjusted close, excluding distributions; in-window splits once",
+    "source": "No common publication-cleared source verified; Alpha Vantage terms reviewed",
+    "reason": "Verified comparable publication-cleared closes unavailable"
+  },
+  "dashboard": {
+    "VIX_Dec16_close": 23.77,
+    "SOFR_Dec15_pct": 4.2
+  }
+}
