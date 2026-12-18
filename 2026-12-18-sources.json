@@ -1,0 +1,53 @@
+{
+  "cutoff": "December 18, 2026, 6:28 a.m. CST (12:28 UTC). Times below are Chicago time.",
+  "stories": [
+    {
+      "source": "https://mistral.ai/news/mistral-5/",
+      "caption": "Mistral AI \u00b7 December 17, 2026",
+      "fact": "On December 17 Mistral announced Nano and Flash previews. Nano has 95 billion total parameters with 7 billion active; Flash has 422 billion total with 24 billion active.",
+      "file": "2026-12-18-mistral.png",
+      "alt": "Nano: 95 billion total and 7 billion active parameters; Flash: 422 billion total and 24 billion active."
+    },
+    {
+      "source": "https://arxiv.org/abs/2612.25661",
+      "caption": "Kim, Choi & Lim \u00b7 December 16, 2026",
+      "fact": "A December 16 paper models market makers with imperfect competition. Temporary price impact and negative autocorrelation arise in the model; the authors distinguish whether the informed trader observes noise trades.",
+      "file": "2026-12-18-impact.png",
+      "alt": "Conceptual distinction between temporary price impact that fades and negative autocorrelation in successive changes."
+    },
+    {
+      "source": "https://www.nyse.com/publicdocs/nyse/markets/nyse/rule-interpretations/2026/Q4_2026_Quarterly_Expiration_RM.pdf",
+      "caption": "NYSE Regulation \u00b7 memo dated December 15, 2026",
+      "fact": "NYSE identifies December 18 as quarterly expiration. Its December 15 memo says changes to the closing-imbalance definition and Closing D Order cutoff had been filed but not yet implemented. Settlement can reference the opening or closing price, depending on the product.",
+      "file": "2026-12-18-expiry.png",
+      "alt": "Two settlement references: opening prices for some products and closing prices for others."
+    },
+    {
+      "source": "https://www.census.gov/construction/nrc/current/",
+      "caption": "U.S. Census Bureau \u00b7 December 17, 2026",
+      "fact": "November starts ran at 1.191 million units annualized, down 7.1% month over month with a \u00b112.6-point margin. Completions ran at 1.109 million, down 12.4% with a \u00b19.1-point margin. Both rates are seasonally adjusted.",
+      "file": "2026-12-18-housing.png",
+      "alt": "Monthly changes with reported margins: starts \u22127.1% \u00b112.6 points; completions \u221212.4% \u00b19.1 points."
+    },
+    {
+      "source": "https://micron.gcs-web.com/news-releases/news-release-details/micron-technology-inc-reports-record-results-first-quarter",
+      "caption": "Micron Technology \u00b7 December 17, 2026",
+      "fact": "Micron reported fiscal Q1 2027 revenue of $63.61 billion, versus $54.23 billion the prior quarter. Fiscal Q2 revenue guidance is $68.0 billion, plus or minus $1.5 billion.",
+      "file": "2026-12-18-micron.png",
+      "alt": "Micron fiscal Q1 actual revenue of $63.61 billion versus Q2 guidance of $68.0 billion \u00b1$1.5 billion."
+    }
+  ],
+  "factor_panel": {
+    "end": "2026-12-17",
+    "previous": "2026-12-16",
+    "target": "2026-11-19",
+    "actual_start": null,
+    "basis": "Split-adjusted close, excluding distributions; in-window splits once",
+    "source": "No common publication-cleared source verified; Alpha Vantage terms reviewed",
+    "reason": "Verified comparable publication-cleared closes unavailable"
+  },
+  "dashboard": {
+    "VIX_Dec17_close": 20.38,
+    "SOFR_Dec16_pct_approx": 4.2
+  }
+}
