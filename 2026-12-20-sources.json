@@ -1,0 +1,53 @@
+{
+  "cutoff": "December 20, 2026, 6:33 a.m. CST (12:33 UTC). Times below are Chicago time.",
+  "stories": [
+    {
+      "source": "https://openai.com/index/introducing-gpt-live-1-2/",
+      "caption": "OpenAI \u00b7 December 18, 2026",
+      "fact": "OpenAI released a voice model that can process video and listen while speaking. This lets a user interrupt as the scene changes.",
+      "file": "2026-12-20-live.png",
+      "alt": "GPT-Live-1.2 processes live audio and video while producing speech."
+    },
+    {
+      "source": "https://arxiv.org/abs/2612.26674",
+      "caption": "Jeannerod, Lapides & Segonne \u00b7 December 16, 2026",
+      "fact": "A December 16 preprint puts several signal-based allocation rules into a common mathematical framework. It examines how inverse-covariance weighting can amplify correlated forecast errors.",
+      "file": "2026-12-20-geometry.png",
+      "alt": "Conceptual diagnostic: shared signal error enters inverse-covariance weighting; compare resulting weight shifts."
+    },
+    {
+      "source": "https://www.nyse.com/trade/hours-calendars",
+      "caption": "NYSE \u00b7 December 24\u201325, 2026 schedule",
+      "fact": "The NYSE calendar sets Thursday\u2019s December 24 core equity close at noon CST and the close for eligible options at 12:15 p.m. CST. Friday, December 25 is a holiday.",
+      "file": "2026-12-20-hours.png",
+      "alt": "December 24 Chicago times: core equities close at noon; eligible options at 12:15 p.m."
+    },
+    {
+      "source": "https://www.reuters.com/business/finance/feds-williams-says-demand-driven-inflation-calls-tighter-monetary-policy-cnbc-2026-12-18/",
+      "caption": "Reuters \u00b7 December 18, 2026 interview",
+      "fact": "New York Fed President John Williams said Friday that the changing drivers of inflation point toward tighter policy. He did not specify a meeting or size for the next move.",
+      "file": "2026-12-20-fed.png",
+      "alt": "Williams favored a tighter stance; the timing and size of a policy move were unspecified."
+    },
+    {
+      "source": "https://www.carnivalcorp.com/wp-content/uploads/2026/03/4Q-2026-Earnings-Release-FINAL-DRAFT.pdf",
+      "caption": "Carnival Corporation \u00b7 December 18, 2026",
+      "fact": "Carnival\u2019s December 18 outlook calls for 2.8% growth in fiscal 2027 net yields versus 1.8% unit-cost growth excluding fuel, both at constant currency.",
+      "file": "2026-12-20-cruise.png",
+      "alt": "Fiscal 2027 constant-currency forecasts: net yields up 2.8%; unit costs excluding fuel up 1.8%."
+    }
+  ],
+  "factor_panel": {
+    "end": "2026-12-18",
+    "previous": "2026-12-17",
+    "target": "2026-11-20",
+    "actual_start": null,
+    "basis": "Split-adjusted close, excluding distributions; in-window splits once",
+    "source": "No common publication-cleared source verified; Alpha Vantage terms reviewed",
+    "reason": "Verified comparable publication-cleared closes unavailable"
+  },
+  "dashboard": {
+    "VIX_Dec18_close": 17.39,
+    "SOFR_Dec17_pct": 4.14
+  }
+}
