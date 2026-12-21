@@ -1,0 +1,53 @@
+{
+  "cutoff": "December 21, 2026, 6:32 a.m. CST (12:32 UTC). Times below are Chicago time.",
+  "stories": [
+    {
+      "source": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "caption": "Anthropic \u00b7 December 18, 2026",
+      "fact": "Anthropic says its next Opus model will block assistance with LLM pretraining research across model sizes. The stated scope includes training data, tokenizers, architectures, optimizers and scaling.",
+      "file": "2026-12-21-opus.png",
+      "alt": "The policy applies to LLM pretraining research, starting with the next Opus model."
+    },
+    {
+      "source": "https://arxiv.org/abs/2612.28838",
+      "caption": "Oda & Izumi \u00b7 December 17, 2026 preprint",
+      "fact": "On 300 masked Japanese bond commentaries, Opus 5.5 achieved 81.2% balanced accuracy on 20-day yield direction when it identified the article year correctly, versus 50.4% when it missed the year.",
+      "file": "2026-12-21-mask.png",
+      "alt": "Balanced accuracy predicting yield direction: 81.2% for correct-year articles and 50.4% for wrong-year articles."
+    },
+    {
+      "source": "https://www.reuters.com/business/wall-st-futures-edge-up-chips-megacaps-fuel-year-end-rally-hopes-2026-12-21/",
+      "caption": "Reuters \u00b7 December 21, 2026 \u00b7 4:20 a.m. CST",
+      "fact": "Reuters reported Nasdaq-100 E-minis up 0.65% and S&P 500 E-minis up 0.41% at 4:20 a.m. CST. The tech-heavy contract led by 0.24 percentage points.",
+      "file": "2026-12-21-futures.png",
+      "alt": "Premarket futures changes: Nasdaq-100 +0.65%, S&P 500 +0.41% at 4:20 a.m. CST."
+    },
+    {
+      "source": "https://www.bea.gov/news/schedule",
+      "caption": "Bureau of Economic Analysis \u00b7 December 23, 2026 schedule",
+      "fact": "BEA schedules the third estimate of third-quarter GDP and the November Personal Income and Outlays report for December 23 at 7:30 a.m. CST.",
+      "file": "2026-12-21-bea.png",
+      "alt": "December 23 at 7:30 a.m. CST: Q3 GDP third estimate and November Personal Income and Outlays."
+    },
+    {
+      "source": "https://www.reuters.com/legal/transactional/dupont-buy-nelipak-163-billion-2026-12-21/",
+      "caption": "Reuters \u00b7 December 21, 2026",
+      "fact": "DuPont agreed to buy Nelipak from Kohlberg for $1.63 billion in cash. The companies expect closing in the second half of 2027, subject to approvals and other conditions.",
+      "file": "2026-12-21-dupont.png",
+      "alt": "Agreement: $1.63 billion cash; expected closing: second half of 2027, conditional."
+    }
+  ],
+  "factor_panel": {
+    "end": "2026-12-18",
+    "previous": "2026-12-17",
+    "target": "2026-11-20",
+    "actual_start": null,
+    "basis": "Split-adjusted close, excluding distributions; in-window splits once",
+    "source": "No common publication-cleared source verified; Alpha Vantage terms reviewed",
+    "reason": "Verified comparable publication-cleared closes unavailable"
+  },
+  "dashboard": {
+    "VIX_Dec18_close": 17.39,
+    "SOFR_Dec17_pct": 4.14
+  }
+}
