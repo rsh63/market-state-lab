@@ -1,0 +1,53 @@
+{
+  "cutoff": "December 22, 2026, 6:33 a.m. CST (12:33 UTC). Times below are Chicago time.",
+  "stories": [
+    {
+      "source": "https://openai.com/index/voyager/",
+      "caption": "OpenAI \u00b7 December 21, 2026",
+      "fact": "OpenAI announced Voyager on December 21. Its first model, GPT-Ada, is available through partnerships with selected companies and research organizations.",
+      "file": "2026-12-22-voyager.png",
+      "alt": "Voyager pairs selected organizations with OpenAI; GPT-Ada is its first model."
+    },
+    {
+      "source": "https://arxiv.org/abs/2612.31420",
+      "caption": "Sumani et al. \u00b7 arXiv listing, December 22, 2026",
+      "fact": "A preprint submitted November 1 and newly listed December 22 reports next-month rank correlations of 0.032 for a network using daily and monthly inputs versus 0.014 for a monthly linear model across 501 large U.S. stocks.",
+      "file": "2026-12-22-ranks.png",
+      "alt": "Next-month rank correlations: 0.032 for the multi-resolution network and 0.014 for the linear model."
+    },
+    {
+      "source": "https://www.reuters.com/business/sp-500-nasdaq-futures-slip-chip-export-control-bill-rekindles-ai-jitters-2026-12-22/",
+      "caption": "Reuters \u00b7 December 22, 2026 \u00b7 3:43 a.m. CST",
+      "fact": "After the House passed chip export-control legislation, Nasdaq-100 E-minis were down 1.00% versus 0.28% for S&P 500 E-minis at 3:43 a.m. CST.",
+      "file": "2026-12-22-chips.png",
+      "alt": "Premarket change at 3:43 a.m. CST: Nasdaq-100 futures \u22121.00%, S&P 500 futures \u22120.28%."
+    },
+    {
+      "source": "https://www.reuters.com/business/retail-consumer/us-holiday-spending-grew-5-2026-visa-spending-data-show-2026-12-22/",
+      "caption": "Visa Retail Spend Monitor via Reuters \u00b7 December 22, 2026",
+      "fact": "Visa\u2019s U.S. monitor covering seven weeks from November 1 showed spending up 5% year over year across payment methods. Online sales rose 9.8%; in-store sales rose 3.2%.",
+      "file": "2026-12-22-spend.png",
+      "alt": "U.S. holiday sales growth: online 9.8% and in-store 3.2%, year over year."
+    },
+    {
+      "source": "https://investor.capitalone.com/news-releases/news-release-details/capital-one-acquire-carscom",
+      "caption": "Capital One \u00b7 December 21, 2026",
+      "fact": "Capital One announced a cash acquisition agreement for Cars.com on December 21. The offer values the equity at approximately $993 million.",
+      "file": "2026-12-22-cars.png",
+      "alt": "Cash consideration: $17 per share; implied equity value: approximately $993 million."
+    }
+  ],
+  "factor_panel": {
+    "end": "2026-12-21",
+    "previous": "2026-12-18",
+    "target": "2026-11-23",
+    "actual_start": null,
+    "basis": "Split-adjusted close, excluding distributions; in-window splits once",
+    "source": "No common publication-cleared source verified; Alpha Vantage terms reviewed",
+    "reason": "Verified comparable publication-cleared closes unavailable"
+  },
+  "dashboard": {
+    "VIX_Dec21_close": 17.0,
+    "SOFR_Dec18_pct": 4.18
+  }
+}
