@@ -1,0 +1,53 @@
+{
+  "cutoff": "December 23, 2026, 6:33 a.m. CST (12:33 UTC). Times below are Chicago time.",
+  "stories": [
+    {
+      "source": "https://www.kimi.com/en/blog/kimi-k3-2-flash",
+      "caption": "Moonshot AI \u00b7 December 22, 2026",
+      "fact": "Moonshot announced K3.2 Flash for its Kimi products, with a one-million-token context window and native image and video inputs.",
+      "file": "2026-12-23-kimi.png",
+      "alt": "Kimi K3.2 Flash supports a one-million-token window and image and video inputs."
+    },
+    {
+      "source": "https://arxiv.org/abs/2612.35567",
+      "caption": "Dou et al. \u00b7 arXiv listing, December 23, 2026",
+      "fact": "A Dou et al. preprint, submitted July 29 and listed December 23, proposes monitoring a pair\u2019s price spread for transitions between strong and weak mean reversion. The authors report a higher Sharpe ratio than for their unmonitored strategy.",
+      "file": "2026-12-23-pairs.png",
+      "alt": "Illustrative decision rule: weakening reversion prompts a pause; renewed reversion prompts a restart review."
+    },
+    {
+      "source": "https://www.reuters.com/business/us-stock-futures-steady-before-inflation-data-ai-worries-focus-2026-12-23/",
+      "caption": "Reuters \u00b7 December 23, 2026 \u00b7 4:27 a.m. CST",
+      "fact": "At 4:27 a.m. CST S&P 500 E-minis were up 0.12% and Nasdaq-100 E-minis were up 0.04%. Both readings precede today\u2019s U.S. data.",
+      "file": "2026-12-23-futures.png",
+      "alt": "At 4:27 a.m. CST S&P futures were up 0.12% and Nasdaq-100 futures up 0.04%."
+    },
+    {
+      "source": "https://www.richmondfed.org/-/media/RichmondFedOrg/region_communities/regional_data_analysis/regional_economy/surveys_of_business_conditions/manufacturing/2026/pdf/mfg_12_22_26.pdf",
+      "caption": "Federal Reserve Bank of Richmond \u00b7 December 22, 2026",
+      "fact": "The Fifth District manufacturing composite edged from 3 in November to 4 in December. Shipments rose from 2 to 7, but new orders fell from 2 to \u22123.",
+      "file": "2026-12-23-orders.png",
+      "alt": "November to December diffusion indexes: shipments 2 to 7; new orders 2 to \u22123."
+    },
+    {
+      "source": "https://news.sap.com/2026/12/sap-to-acquire-pigment-deliver-autonomous-enterprise-planning/",
+      "caption": "SAP \u00b7 December 22, 2026",
+      "fact": "SAP and Pigment announced exclusive discussions about SAP acquiring the enterprise planning software company. The companies confirmed negotiations, not a completed acquisition.",
+      "file": "2026-12-23-sap.png",
+      "alt": "SAP and Pigment: exclusive discussions confirmed; acquisition closing unconfirmed."
+    }
+  ],
+  "factor_panel": {
+    "end": "2026-12-22",
+    "previous": "2026-12-21",
+    "target": "2026-11-24",
+    "actual_start": null,
+    "basis": "Split-adjusted close, excluding distributions; in-window splits once",
+    "source": "No common publication-cleared source verified; Alpha Vantage terms reviewed",
+    "reason": "Verified comparable publication-cleared closes unavailable"
+  },
+  "dashboard": {
+    "VIX_Dec22_close": 17.35,
+    "SOFR_Dec21_pct": 4.17
+  }
+}
