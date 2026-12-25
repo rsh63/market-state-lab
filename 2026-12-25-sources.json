@@ -1,0 +1,54 @@
+{
+  "cutoff": "December 25, 2026, 6:29 a.m. CST (12:29 UTC). Times below are Chicago time.",
+  "stories": [
+    {
+      "source": "https://hunyuan.tencent.com/model/hy-model/update-log",
+      "caption": "Tencent \u00b7 model log updated December 24, 2026",
+      "fact": "Tencent\u2019s Hy4.1 Flash update describes using its WorkBuddy environment in reinforcement learning and expanding training examples drawn from everyday work.",
+      "file": "2026-12-25-workbuddy.png",
+      "alt": "Tencent\u2019s two training changes: the WorkBuddy environment for reinforcement learning and more everyday work examples."
+    },
+    {
+      "source": "https://arxiv.org/abs/2612.36065",
+      "caption": "arXiv \u00b7 December 2026 \u00b7 listed December 22",
+      "fact": "Researchers used order-level records to teach a model how much volume is ahead of a resting order when only aggregate depth is visible. Across 71 U.S. stocks, median position error was 2.98%, versus 6.57% for the best fixed rule.",
+      "file": "2026-12-25-queue.png",
+      "alt": "Median queue-position error across 71 stocks: fixed rule 6.57%, learned estimate 2.98%."
+    },
+    {
+      "source": "https://apnews.com/article/dcbd87ad2f33878336d558458af1d023",
+      "caption": "Associated Press \u00b7 December 24, 2026 close",
+      "fact": "The S&P 500 rose 0.7% and the Nasdaq Composite gained 0.6% on Christmas Eve. The market finished a second consecutive week higher.",
+      "file": "2026-12-25-close.png",
+      "alt": "December 24 session gains: S&P 500 0.7%, Nasdaq Composite 0.6%."
+    },
+    {
+      "source": "https://oui.doleta.gov/press/2026/122326.pdf",
+      "caption": "U.S. Department of Labor \u00b7 December 23, 2026",
+      "fact": "Initial claims were unchanged at 181,000 for the week ended December 19. The four-week average fell from 187,000 to 184,500, according to the December 23 release at 7:30 a.m. CST.",
+      "file": "2026-12-25-claims.png",
+      "alt": "Four-week average initial claims: previous 187 thousand, latest 184.5 thousand."
+    },
+    {
+      "source": "https://www.imperialbrandsplc.com/news/key-announcements/2026/imperial-brands-response-to-statement-from-altria--acting-togeth1",
+      "caption": "Imperial Brands \u00b7 December 24, 2026",
+      "fact": "Imperial said Altria and Japan Tobacco proposed \u00a340 cash per share, valuing its equity at about \u00a330.2 billion. The board indicated it would be minded to recommend a firm offer subject to agreement on other terms.",
+      "file": "2026-12-25-imperial.png",
+      "alt": "Imperial Brands: proposed cash price \u00a340 per share; status conditional, not a firm offer."
+    }
+  ],
+  "factor_panel": {
+    "end": "2026-12-24",
+    "previous": "2026-12-23",
+    "calendar_candidate": "2026-11-25",
+    "target": "2026-11-26",
+    "actual_start": null,
+    "basis": "Split-adjusted close, excluding distributions; in-window splits once",
+    "source": "No common publication-cleared source verified; Alpha Vantage terms reviewed",
+    "reason": "Verified comparable publication-cleared closes unavailable"
+  },
+  "dashboard": {
+    "VIX_Dec24_close": 14.82,
+    "SOFR_Dec23_pct": 4.19
+  }
+}
