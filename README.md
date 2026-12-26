@@ -37,7 +37,7 @@ If the work is useful, star the repository so other MATLAB and quantitative-fina
 
 ## Repository map
 
-- [Dated 2026 editions](#archive)
+- [Dated editions](#archive)
 - [Inaugural edition — August 11, 2026](INAUGURAL_ISSUE.md)
 - All dated companions are stored at the repository root using the `YYYY-MM-DD.md` convention.
 
