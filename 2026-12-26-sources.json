@@ -1,0 +1,54 @@
+{
+  "cutoff": "December 26, 2026, 6:29 a.m. CST (12:29 UTC). Times below are Chicago time.",
+  "stories": [
+    {
+      "source": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
+      "caption": "InclusionAI \u00b7 model card updated December 25, 2026",
+      "fact": "The developer reports a score of 41 on Artificial Analysis Intelligence Index v5.1.1, versus 30 for Ling-3.2-flash at the same parameter scale. The multimodal model activates 25 billion of its 560 billion parameters per token.",
+      "file": "2026-12-26-ling.png",
+      "alt": "Benchmark points reported by InclusionAI: Ling-3.2-flash 30, Ling-3.3-flash 41."
+    },
+    {
+      "source": "https://arxiv.org/abs/2612.39489",
+      "caption": "Di Paolo et al. \u00b7 arXiv \u00b7 December 23, 2026",
+      "fact": "In a theoretical model of an automated pool that resets quotes around fair value, shorter information delays reduce expected loss against informed traders. For the fixed-curve pool studied, shorter block intervals do not reduce total loss relative to rebalancing.",
+      "file": "2026-12-26-lag.png",
+      "alt": "Model comparison: fixed curve with shorter blocks versus refreshed quote with fresher information."
+    },
+    {
+      "source": "https://www.cboe.com/notices/content/?id=62780",
+      "caption": "Cboe holiday notice \u00b7 December 2026 \u00b7 all times CST",
+      "fact": "Cboe\u2019s holiday notice lists the regular-session close for C1 RUT, SPX, VIX and XSP options at 3:15 p.m. CST on December 31, versus 12:15 p.m. on December 24. January 1 is closed.",
+      "file": "2026-12-26-hours.png",
+      "alt": "C1 proprietary index options scheduled regular close: December 24 at 12:15 p.m. CST; December 31 at 3:15 p.m. CST."
+    },
+    {
+      "source": "https://www.bea.gov/index.php/news/2026/gdp-third-estimate-industries-corporate-profits-state-gdp-and-state-personal-income-3rd",
+      "caption": "U.S. Bureau of Economic Analysis \u00b7 December 23, 2026",
+      "fact": "BEA\u2019s third estimate left annualized real GDP growth at 4.3% in Q3, following 2.2% in Q2. Investment, consumer spending and government spending contributed to growth; exports declined.",
+      "file": "2026-12-26-gdp.png",
+      "alt": "Annualized real GDP growth: Q2 2026 2.2%, Q3 third estimate 4.3%."
+    },
+    {
+      "source": "https://global.toyota/en/company/profile/production-sales-figures/202611.html",
+      "caption": "Toyota Motor Corp. \u00b7 December 24, 2026",
+      "fact": "Toyota and Lexus sold 832,301 vehicles worldwide in November, down 7.6% year over year. The December 24 release covers production and exports separately from sales.",
+      "file": "2026-12-26-toyota.png",
+      "alt": "Toyota including Lexus: 832,301 worldwide November sales; down 7.6% from November 2025."
+    }
+  ],
+  "factor_panel": {
+    "end": "2026-12-24",
+    "previous": "2026-12-23",
+    "calendar_candidate": "2026-11-25",
+    "target": "2026-11-26",
+    "actual_start": null,
+    "basis": "Split-adjusted close, excluding distributions; in-window splits once",
+    "source": "No common publication-cleared source verified; Alpha Vantage terms reviewed",
+    "reason": "Verified comparable publication-cleared closes unavailable"
+  },
+  "dashboard": {
+    "VIX_Dec24_close": 14.82,
+    "SOFR_Dec23_pct": 4.19
+  }
+}

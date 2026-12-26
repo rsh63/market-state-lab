@@ -2,7 +2,7 @@
 
 **Five verified market signals—plus volatility, execution-risk, factor, and MATLAB-system implications before the U.S. open.**
 
-[Subscribe by email](https://market-state-lab.ghost.io/?utm_source=github&utm_medium=repository&utm_campaign=qmb_growth#/portal/signup) · [Read on LinkedIn](https://www.linkedin.com/newsletters/market-state-lab-7492957414569324544/) · [Latest GitHub companion](2026-12-25.md)
+[Subscribe by email](https://market-state-lab.ghost.io/?utm_source=github&utm_medium=repository&utm_campaign=qmb_growth#/portal/signup) · [Read on LinkedIn](https://www.linkedin.com/newsletters/market-state-lab-7492957414569324544/) · [Latest GitHub companion](2026-12-26.md)
 
 Market State Lab publishes the free **Quant Market Brief** for quantitative traders, MATLAB users, and market practitioners. Each edition separates facts, inference, and uncertainty across exactly five developments, then translates them into a market-state dashboard, execution controls, model-hygiene reminders, and one testable research question.
 
@@ -10,7 +10,7 @@ Market State Lab publishes the free **Quant Market Brief** for quantitative trad
 
 ## Start here
 
-- **Latest:** [Quant Market Brief — December 25, 2026](2026-12-25.md)
+- **Latest:** [Quant Market Brief — December 26, 2026](2026-12-26.md)
 - **Practical resource:** [MATLAB Event-Risk and Execution Checklist](MATLAB_EVENT_RISK_EXECUTION_CHECKLIST.md)
 - **Methodology:** [Source and evidence standards](METHODOLOGY.md)
 - **MATLAB example:** [`marketStateScore.m`](marketStateScore.m)
@@ -56,7 +56,7 @@ This publication is for research and education—not individualized financial ad
 
 ### December 2026
 
-[December 25](2026-12-25.md) · [December 24](2026-12-24.md) · [December 23](2026-12-23.md) · [December 22](2026-12-22.md) · [December 21](2026-12-21.md) · [December 20](2026-12-20.md) · [December 19](2026-12-19.md) · [December 18](2026-12-18.md) · [December 17](2026-12-17.md) · [December 16](2026-12-16.md) · [December 15](2026-12-15.md) · [December 14](2026-12-14.md) · [December 13](2026-12-13.md) · [December 12](2026-12-12.md) · [December 11](2026-12-11.md) · [December 10](2026-12-10.md) · [December 9](2026-12-09.md) · [December 8](2026-12-08.md) · [December 7](2026-12-07.md) · [December 6](2026-12-06.md) · [December 5](2026-12-05.md) · [December 4](2026-12-04.md) · [December 3](2026-12-03.md) · [December 2](2026-12-02.md) · [December 1](2026-12-01.md)
+[December 26](2026-12-26.md) · [December 25](2026-12-25.md) · [December 24](2026-12-24.md) · [December 23](2026-12-23.md) · [December 22](2026-12-22.md) · [December 21](2026-12-21.md) · [December 20](2026-12-20.md) · [December 19](2026-12-19.md) · [December 18](2026-12-18.md) · [December 17](2026-12-17.md) · [December 16](2026-12-16.md) · [December 15](2026-12-15.md) · [December 14](2026-12-14.md) · [December 13](2026-12-13.md) · [December 12](2026-12-12.md) · [December 11](2026-12-11.md) · [December 10](2026-12-10.md) · [December 9](2026-12-09.md) · [December 8](2026-12-08.md) · [December 7](2026-12-07.md) · [December 6](2026-12-06.md) · [December 5](2026-12-05.md) · [December 4](2026-12-04.md) · [December 3](2026-12-03.md) · [December 2](2026-12-02.md) · [December 1](2026-12-01.md)
 
 ### November 2026
 
