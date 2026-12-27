@@ -1,0 +1,134 @@
+{
+  "cutoff": "December 27, 2026, 6:31 a.m. CST (12:31 UTC). Times below are Chicago time.",
+  "stories": [
+    {
+      "source": "https://www.kimi.com/en/product-updates/weekly-update-2026-12-22",
+      "caption": "Moonshot AI \u00b7 December 25, 2026",
+      "fact": "In its December 25 update, Moonshot said K3.2 Flash was rolling out across its web, mobile, Work and Code products. Flash accepts images and video and is designed for tasks such as extracting information from documents.",
+      "file": "2026-12-27-kimi.png",
+      "alt": "Kimi task guide: Flash for document extraction; pair with K3.1 Pro for more complex work."
+    },
+    {
+      "source": "https://arxiv.org/abs/2612.39081",
+      "caption": "Bao, Shi & Yang \u00b7 arXiv \u00b7 December 23, 2026",
+      "fact": "A December 23 preprint models managers with periodic benchmark reviews and costly rebalancing. Managers with identical benchmark performance can make different decisions because they carry different holdings into the next period.",
+      "file": "2026-12-27-weights.png",
+      "alt": "Conceptual comparison: equal benchmark performance, different inherited holdings and potentially different decisions."
+    },
+    {
+      "source": "https://www.ici.org/research/stats/combined_flows",
+      "caption": "Investment Company Institute \u00b7 December 23, 2026",
+      "fact": "For the week ended December 16, ICI estimated net ETF issuance of $59.16 billion and net withdrawals of $81.70 billion from long-term mutual funds. The combined outflow was $22.54 billion, reported December 23.",
+      "file": "2026-12-27-flows.png",
+      "alt": "Diverging bars in billions: ETF net issuance +59.16; mutual-fund flows \u221281.70; combined \u221222.54."
+    },
+    {
+      "source": "https://www.conference-board.org/topics/consumer-confidence/",
+      "caption": "The Conference Board \u00b7 December 22, 2026",
+      "fact": "The Conference Board\u2019s December 22 release put consumer confidence at 92.2, down from a revised 102.4 in November. The December expectations index fell to 73.8.",
+      "file": "2026-12-27-confidence.png",
+      "alt": "Consumer Confidence Index, 1985 equals 100: November 102.4, December 92.2."
+    },
+    {
+      "source": "https://www.stats.gov.cn/sj/zxfb/202612/t20261227_1966160.html",
+      "caption": "National Bureau of Statistics of China \u00b7 December 27, 2026",
+      "fact": "China reported that profits at industrial firms above its size threshold rose 14.8% year over year in January\u2013November. Computer, communications and other electronics equipment makers gained 103.1%; automakers\u2019 profits fell 28.5%.",
+      "file": "2026-12-27-profits.png",
+      "alt": "Year-over-year profit growth for January\u2013November: all covered industry 14.8%; computer, communications and other electronics equipment 103.1%."
+    }
+  ],
+  "graphic_inputs": [
+    [
+      "Kimi\u2019s two-model workflow",
+      "Task routing described in the December product update",
+      [
+        [
+          "Document extraction",
+          "K3.2 Flash"
+        ],
+        [
+          "More complex work",
+          "Pair with K3.1 Pro"
+        ]
+      ]
+    ],
+    [
+      "Why holdings matter at review time",
+      "Conceptual result from a portfolio-choice model",
+      [
+        [
+          "Same benchmark performance",
+          "Different starting weights"
+        ],
+        [
+          "Costly rebalancing",
+          "Decisions can diverge"
+        ]
+      ]
+    ],
+    [
+      "ETF issuance only partly offsets withdrawals",
+      "Week ended December 16, 2026   /   USD billions",
+      [
+        [
+          "ETF net issuance",
+          59.16
+        ],
+        [
+          "Mutual-fund flows",
+          -81.7
+        ],
+        [
+          "Combined",
+          -22.54
+        ]
+      ]
+    ],
+    [
+      "U.S. consumer confidence falls",
+      "Index level   /   1985 = 100",
+      [
+        [
+          "November (revised)",
+          102.4
+        ],
+        [
+          "December",
+          92.2
+        ]
+      ],
+      115,
+      ""
+    ],
+    [
+      "China\u2019s industrial profits: uneven growth",
+      "January\u2013November 2026 vs. a year earlier   /   percent",
+      [
+        [
+          "All covered industry",
+          14.8
+        ],
+        [
+          "Computers, telecom & electronics",
+          103.1
+        ]
+      ],
+      115,
+      "%"
+    ]
+  ],
+  "factor_panel": {
+    "end": "2026-12-24",
+    "previous": "2026-12-23",
+    "calendar_candidate": "2026-11-25",
+    "target": "2026-11-26",
+    "actual_start": null,
+    "basis": "Split-adjusted close, excluding distributions; in-window splits once",
+    "source": "No common publication-cleared source verified; Alpha Vantage terms reviewed",
+    "reason": "Verified comparable publication-cleared closes unavailable"
+  },
+  "dashboard": {
+    "VIX_Dec24_close": 14.82,
+    "SOFR_Dec23_pct": 4.19
+  }
+}
