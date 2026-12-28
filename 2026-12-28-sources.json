@@ -1,0 +1,127 @@
+{
+  "cutoff": "December 28, 2026, 6:28 a.m. CST (12:28 UTC). Times below are Chicago time.",
+  "stories": [
+    {
+      "source": "https://huggingface.co/FermionResearch/Neutrino-2",
+      "caption": "Fermion Research \u00b7 weights manifest dated December 23, 2026",
+      "fact": "Fermion reports a 4.8 GB model file for Neutrino-2, derived from Inkling-2-Mini, plus an optional 131 MB speculative decoding head. Its weights manifest is dated December 23.",
+      "file": "2026-12-28-neutrino.png",
+      "alt": "Neutrino-2: 4.8 GB for the model file and 131 MB for the optional decoding head."
+    },
+    {
+      "source": "https://arxiv.org/abs/2612.38058",
+      "caption": "arXiv:2612.38058 \u00b7 December 2026",
+      "fact": "A December preprint gives an online allocation rule whose memory and per-round work depend on the number of assets rather than the length of trading history. Its cumulative log-wealth shortfall against the best constant-weight portfolio in hindsight grows at most logarithmically in the number of rounds for a fixed universe.",
+      "file": "2026-12-28-memory.png",
+      "alt": "Two model dimensions: more trading rounds do not increase the per-round resource bound; more assets can raise it."
+    },
+    {
+      "source": "https://markets.businessinsider.com/news/stocks/stock-markets-change-us-military-strike-cuba-trump-drone-missile-2026-12",
+      "caption": "Business Insider \u00b7 December 28, 2026 \u00b7 indicative snapshot",
+      "fact": "Shortly after 4:30 a.m. CST, Nasdaq futures were down 0.93% and S&P 500 futures were down 0.50%, according to Business Insider.",
+      "file": "2026-12-28-futures.png",
+      "alt": "Reported futures changes shortly after 4:30 a.m. CST: Nasdaq \u22120.93% and S&P 500 \u22120.50%."
+    },
+    {
+      "source": "https://www.census.gov/econ/indicators/release_schedule.html",
+      "caption": "U.S. Census Bureau \u00b7 December 28, 2026 release schedule",
+      "fact": "Census schedules its November advance estimates of goods trade and retail and wholesale inventories for 7:30 a.m. CST today, one hour before the regular equity open.",
+      "file": "2026-12-28-census.png",
+      "alt": "December 28 Chicago clock: 7:30 a.m. scheduled Census release; 8:30 a.m. regular equity open."
+    },
+    {
+      "source": "https://www.prysmian.com/sites/www.prysmian.com/files/media/documents/2812_PR_Prysmian%20to%20acquire%20TKH%20Group%E2%80%99s%20optical%20fiber%20activities%20to%20support%20Digital%20Solutions%20gr.pdf",
+      "caption": "Prysmian \u00b7 December 28, 2026 announcement",
+      "fact": "Prysmian announced an all-cash agreement for TKH\u2019s optical-fiber activities at \u20ac225 million enterprise value. It expects the business to generate \u20ac33 million of EBITDA in 2026.",
+      "file": "2026-12-28-fiber.png",
+      "alt": "Agreed enterprise value of \u20ac225 million alongside expected 2026 EBITDA of \u20ac33 million."
+    }
+  ],
+  "graphic_inputs": [
+    [
+      "Neutrino-2 on disk",
+      "Published file sizes   /   excludes runtime memory",
+      [
+        [
+          "Model file",
+          "4.8 GB"
+        ],
+        [
+          "Optional decoding head",
+          "131 MB"
+        ]
+      ]
+    ],
+    [
+      "What grows with the asset universe?",
+      "Conceptual reading of the per-round resource bound",
+      [
+        [
+          "More trading rounds",
+          "Bound stays fixed"
+        ],
+        [
+          "More assets",
+          "Bound can increase"
+        ]
+      ]
+    ],
+    [
+      "Futures before the cash open",
+      "December 28   /   shortly after 4:30 a.m. CST",
+      [
+        [
+          "Nasdaq futures",
+          "\u22120.93%"
+        ],
+        [
+          "S&P 500 futures",
+          "\u22120.50%"
+        ]
+      ]
+    ],
+    [
+      "One hour separates the two events",
+      "December 28   /   Chicago time",
+      [
+        [
+          "Census release",
+          "7:30 a.m. scheduled"
+        ],
+        [
+          "Regular equity open",
+          "8:30 a.m. scheduled"
+        ]
+      ]
+    ],
+    [
+      "TKH optical-fiber agreement",
+      "Announced terms and management estimate",
+      [
+        [
+          "Enterprise value",
+          "\u20ac225 million"
+        ],
+        [
+          "Expected 2026 EBITDA",
+          "\u20ac33 million"
+        ]
+      ]
+    ]
+  ],
+  "factor_panel": {
+    "end": "2026-12-24",
+    "previous": "2026-12-23",
+    "calendar_candidate": "2026-11-25",
+    "target": "2026-11-26",
+    "actual_start": null,
+    "basis": "Split-adjusted close, excluding distributions; in-window splits once",
+    "source": "No common publication-cleared source verified; Alpha Vantage terms reviewed",
+    "reason": "Verified comparable publication-cleared closes unavailable"
+  },
+  "dashboard": {
+    "VIX_Dec28_021516_CST": 17.13,
+    "VIX_Dec24_close": 14.82,
+    "SOFR_Dec23_pct": 4.19
+  }
+}
