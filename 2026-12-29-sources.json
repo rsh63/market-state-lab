@@ -1,0 +1,129 @@
+{
+  "cutoff": "December 29, 2026, 6:37 a.m. CST (12:37 UTC). Times below are Chicago time.",
+  "stories": [
+    {
+      "source": "https://arxiv.org/abs/2612.44721",
+      "caption": "Chen et al. \u00b7 December 28, 2026",
+      "fact": "The LLaDA3.0-Live preprint reports 600 ms interruption latency and 990 ms resumption latency for a model that listens while speaking. It separates dialogue from work delegated in the background.",
+      "file": "2026-12-29-speech.png",
+      "alt": "Reported LLaDA3.0-Live timing: interruption 600 milliseconds and resumption 990 milliseconds."
+    },
+    {
+      "source": "https://arxiv.org/abs/2612.36412",
+      "caption": "Lu et al. \u00b7 December 22, 2026",
+      "fact": "A December 22 preprint evaluates agents on market periods after the models were released, using local backtests and broker-connected paper trading for stocks, ETFs and options. The authors found sustained profitability difficult.",
+      "file": "2026-12-29-sortino.png",
+      "alt": "SortinoStreet evaluates post-release observations in two settings: local backtests and broker-connected paper trading."
+    },
+    {
+      "source": "https://www.reuters.com/business/us-stock-futures-slip-ai-trade-cuba-jitters-persist-yields-jump-2026-12-29/",
+      "caption": "Reuters \u00b7 December 29, 2026 \u00b7 premarket report",
+      "fact": "Reuters reported that the 10-year Treasury yield exceeded 5% for the first time since December 4. At 4:45 a.m. CST, S&P 500 E-minis were down 0.12% and Nasdaq-100 E-minis were down 0.23%.",
+      "file": "2026-12-29-yield.png",
+      "alt": "Reported futures changes at 4:45 a.m. CST: S&P 500 E-minis \u22120.12%, Nasdaq-100 E-minis \u22120.23%."
+    },
+    {
+      "source": "https://www.dallasfed.org/research/surveys/tmos/2026/2612",
+      "caption": "Federal Reserve Bank of Dallas \u00b7 December 28, 2026",
+      "fact": "The December Dallas Fed survey\u2019s production index rose from 4.4 to 20.2, while its general business activity index fell from 6.8 to \u22121.9.",
+      "file": "2026-12-29-texas.png",
+      "alt": "November to December Dallas Fed indexes: production 4.4 to 20.2; general business activity 6.8 to \u22121.9."
+    },
+    {
+      "source": "https://www.sumitomo-chem.co.jp/english/news/files/docs/20261224e.pdf",
+      "caption": "Sumitomo Chemical \u00b7 December 24, 2026",
+      "fact": "Sumitomo Chemical agreed on December 24 to buy all shares of Toray Battery Separator Film Korea. It targets March 31, 2027 for the transfer, subject to approvals and other conditions.",
+      "file": "2026-12-29-separator.png",
+      "alt": "Deal timeline: agreement December 24, 2026; conditional share transfer planned for March 31, 2027."
+    }
+  ],
+  "graphic_inputs": [
+    [
+      "Two different conversational delays",
+      "Author-reported benchmark latency   /   milliseconds",
+      [
+        [
+          "Interruption",
+          600
+        ],
+        [
+          "Resumption",
+          990
+        ]
+      ],
+      1100,
+      " ms"
+    ],
+    [
+      "Testing beyond the model release date",
+      "Evaluation design   /   same trading environment",
+      [
+        [
+          "Historical replay",
+          "Local backtest"
+        ],
+        [
+          "Prospective execution",
+          "Broker paper account"
+        ]
+      ]
+    ],
+    [
+      "Equity futures as yields rise",
+      "December 29   /   4:45 a.m. CST   /   indicative",
+      [
+        [
+          "S&P 500 E-minis",
+          "\u22120.12%"
+        ],
+        [
+          "Nasdaq-100 E-minis",
+          "\u22120.23%"
+        ]
+      ]
+    ],
+    [
+      "Texas output and sentiment diverge",
+      "Diffusion index levels   /   November \u2192 December",
+      [
+        [
+          "Factory production",
+          "4.4  \u2192  20.2"
+        ],
+        [
+          "General business activity",
+          "6.8  \u2192  \u22121.9"
+        ]
+      ]
+    ],
+    [
+      "Korean battery-separator transfer",
+      "Agreed acquisition   /   not closed",
+      [
+        [
+          "Agreement signed",
+          "December 24, 2026"
+        ],
+        [
+          "Planned transfer",
+          "March 31, 2027 (conditional)"
+        ]
+      ]
+    ]
+  ],
+  "factor_panel": {
+    "end": "2026-12-28",
+    "previous": "2026-12-24",
+    "calendar_candidate": "2026-11-30",
+    "target": "2026-11-30",
+    "actual_start": null,
+    "basis": "Split-adjusted close, excluding distributions; in-window splits once",
+    "source": "No common publication-cleared source verified; Alpha Vantage terms reviewed",
+    "reason": "Verified comparable publication-cleared closes unavailable"
+  },
+  "dashboard": {
+    "VIX_Dec29_043046_CST": 15.93,
+    "VIX_Dec28_close": 15.43,
+    "SOFR_Dec24_pct": 4.22
+  }
+}
