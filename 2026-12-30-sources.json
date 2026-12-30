@@ -1,0 +1,127 @@
+{
+  "cutoff": "December 30, 2026, 6:34 a.m. CST (12:34 UTC). Times below are Chicago time.",
+  "stories": [
+    {
+      "source": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+      "caption": "Google \u00b7 December 29, 2026",
+      "fact": "Google says code for Gemini 4 Hydrogen and Carbon was copied from a testing environment on December 24\u201325. It blocked the access and found no indication that unreleased models were accessed.",
+      "file": "2026-12-30-gemini.png",
+      "alt": "Google\u2019s disclosure separates confirmed code copying from unconfirmed access to model weights."
+    },
+    {
+      "source": "https://arxiv.org/abs/2612.42444",
+      "caption": "Zhang et al. \u00b7 December 26, 2026",
+      "fact": "Across 95 ES sessions, researchers found that treating aggressor records as resting fills created fictitious executions. After correction, two replay engines agreed on 99.94% of fills.",
+      "file": "2026-12-30-fills.png",
+      "alt": "Two replay rules distinguish erroneous resting fills from a corrected aggressor classification."
+    },
+    {
+      "source": "https://www.reuters.com/legal/government/wall-st-futures-subdued-ai-jitters-persist-fed-minutes-tap-2026-12-30/",
+      "caption": "Reuters \u00b7 December 30, 2026 \u00b7 indicative",
+      "fact": "At 4:46 a.m. CST, Nasdaq-100 E-minis were up 0.30% and S&P 500 E-minis up 0.01%, according to Reuters.",
+      "file": "2026-12-30-futures.png",
+      "alt": "Reported premarket changes: Nasdaq-100 futures +0.30%; S&P 500 futures +0.01%."
+    },
+    {
+      "source": "https://www.fhfa.gov/reports/house-price-index/2026/12",
+      "caption": "FHFA \u00b7 December 29, 2026",
+      "fact": "FHFA reported a seasonally adjusted October decline of 0.6% nationally and 2.2% in West South Central. National prices were still 1.5% above October 2025.",
+      "file": "2026-12-30-housing.png",
+      "alt": "October monthly home-price changes: United States \u22120.6% and West South Central \u22122.2%."
+    },
+    {
+      "source": "https://investor.wedbush.com/wedbush/article/bizwire-2026-12-29-surf-air-mobility-to-acquire-tuvoli-adding-financial-technology-solutions-and-accelerating-growth-via-established-customer-base-for-surfos",
+      "caption": "Surf Air Mobility \u00b7 December 29, 2026",
+      "fact": "Surf Air announced a deal worth up to approximately $30.7 million in cash, shares and earn-out payments. Tuvoli adds charter payments to the SurfOS offering.",
+      "file": "2026-12-30-tuvoli.png",
+      "alt": "Tuvoli\u2019s payment volume is distinguished from the fees Surf Air hopes to earn."
+    }
+  ],
+  "graphic_inputs": [
+    [
+      "What Google confirmed",
+      "Gemini 4 Hydrogen and Carbon",
+      [
+        [
+          "Model code",
+          "Copied from test environment"
+        ],
+        [
+          "Model weights",
+          "Theft not confirmed"
+        ]
+      ]
+    ],
+    [
+      "One feed record, two interpretations",
+      "ES market-making replay \u00b7 conceptual comparison",
+      [
+        [
+          "Erroneous interpretation",
+          "Credit a resting fill"
+        ],
+        [
+          "Corrected interpretation",
+          "Identify aggressor record"
+        ]
+      ]
+    ],
+    [
+      "Two different futures indications",
+      "December 30 \u00b7 4:46 a.m. CST \u00b7 percent change",
+      [
+        [
+          "Nasdaq-100 E-minis",
+          "+0.30%"
+        ],
+        [
+          "S&P 500 E-minis",
+          "+0.01%"
+        ]
+      ]
+    ],
+    [
+      "October home prices",
+      "September to October 2026 \u00b7 seasonally adjusted",
+      [
+        [
+          "United States",
+          "\u22120.6%"
+        ],
+        [
+          "West South Central",
+          "\u22122.2%"
+        ]
+      ]
+    ],
+    [
+      "How to read the Tuvoli deal",
+      "Aviation payments \u00b7 proposed acquisition",
+      [
+        [
+          "Platform volume",
+          "Payments processed"
+        ],
+        [
+          "Revenue opportunity",
+          "Fees on transactions"
+        ]
+      ]
+    ]
+  ],
+  "factor_panel": {
+    "end": "2026-12-29",
+    "previous": "2026-12-28",
+    "calendar_candidate": "2026-12-01",
+    "target": "2026-12-01",
+    "actual_start": null,
+    "basis": "Split-adjusted close, excluding distributions; in-window splits once",
+    "source": "No common publication-cleared source verified; Alpha Vantage terms reviewed",
+    "reason": "Verified comparable publication-cleared closes unavailable"
+  },
+  "dashboard": {
+    "VIX_Dec29_close": 15.55,
+    "VIX_Dec28_close": 15.43,
+    "SOFR_Dec28_pct": 4.22
+  }
+}
