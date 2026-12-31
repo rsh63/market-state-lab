@@ -1,0 +1,127 @@
+{
+  "cutoff": "December 31, 2026, 6:28 a.m. CST (12:28 UTC). Times below are Chicago time.",
+  "stories": [
+    {
+      "source": "https://arxiv.org/abs/2612.46228",
+      "caption": "Choo Sin Wai et al. \u00b7 December 29, 2026",
+      "fact": "A new recurrent language architecture stores the query used to make a prediction and reuses it when the observation arrives. Memory can then correct the prediction actually made.",
+      "file": "2026-12-31-memory.png",
+      "alt": "Forecast uses a query to predict at one step and the same query to update memory at the next."
+    },
+    {
+      "source": "https://arxiv.org/abs/2612.42836",
+      "caption": "Yadav & Rodriguez Dominguez \u00b7 revised December 29, 2026",
+      "fact": "A revised preprint shows that two graph models with similar forecast errors can react oppositely to a common shock: one concentrates its attention, the other disperses it. Bank-stock tests supported the result in shallow models.",
+      "file": "2026-12-31-banks.png",
+      "alt": "Two comparably accurate fits can concentrate or disperse attention under the same common shock."
+    },
+    {
+      "source": "https://www.reuters.com/business/wall-st-set-weakest-year-since-2022-ai-jitters-rate-hikes-dent-appetite-2026-12-31/",
+      "caption": "Reuters \u00b7 December 31, 2026 \u00b7 indicative",
+      "fact": "At 5:03 a.m. CST, S&P 500 E-minis were down 0.37% and Nasdaq-100 E-minis down 0.38%. Reuters also reported a rise in Brent crude.",
+      "file": "2026-12-31-futures.png",
+      "alt": "December 31 at 5:03 a.m. CST: S&P 500 futures \u22120.37%; Nasdaq-100 futures \u22120.38%."
+    },
+    {
+      "source": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm",
+      "caption": "Federal Reserve \u00b7 December 30, 2026",
+      "fact": "Minutes released December 30 show that almost all participants saw further rate increases as likely appropriate under their baseline outlooks. The December 8\u20139 meeting had raised the target range to 4.00\u20134.25%.",
+      "file": "2026-12-31-fed.png",
+      "alt": "December meeting: target 4.00\u20134.25%; subsequent increases conditional on the outlook."
+    },
+    {
+      "source": "https://www.sec.gov/Archives/edgar/data/2120882/000119312526513909/d525747d6k.htm",
+      "caption": "SK hynix Form 6-K \u00b7 December 30, 2026",
+      "fact": "SK hynix announced plans to acquire \u20ac6.53 billion of deep-ultraviolet chipmaking equipment from ASML, with deliveries staged over two years to support memory production.",
+      "file": "2026-12-31-scanners.png",
+      "alt": "A \u20ac6.53 billion equipment commitment is distinguished from deliveries planned over two years."
+    }
+  ],
+  "graphic_inputs": [
+    [
+      "Which prediction gets corrected?",
+      "Forecast \u00b7 recurrent memory design",
+      [
+        [
+          "Before observation",
+          "Query makes prediction"
+        ],
+        [
+          "After observation",
+          "Same query directs update"
+        ]
+      ]
+    ],
+    [
+      "One bank shock, two readings",
+      "Conceptual comparison \u00b7 similar forecast errors",
+      [
+        [
+          "One trained model",
+          "Attention concentrates"
+        ],
+        [
+          "Another trained model",
+          "Attention disperses"
+        ]
+      ]
+    ],
+    [
+      "Two indexes, one early direction",
+      "December 31 \u00b7 5:03 a.m. CST \u00b7 futures change",
+      [
+        [
+          "S&P 500 E-minis",
+          "\u22120.37%"
+        ],
+        [
+          "Nasdaq-100 E-minis",
+          "\u22120.38%"
+        ]
+      ]
+    ],
+    [
+      "Decision versus outlook",
+      "December 8\u20139 meeting \u00b7 minutes released December 30",
+      [
+        [
+          "Target after decision",
+          "4.00\u20134.25%"
+        ],
+        [
+          "Further increases",
+          "Conditional on outlook"
+        ]
+      ]
+    ],
+    [
+      "Ordering tools is not producing chips",
+      "ASML deep-ultraviolet scanners for SK hynix",
+      [
+        [
+          "Equipment commitment",
+          "\u20ac6.53 billion"
+        ],
+        [
+          "Delivery program",
+          "Staged over two years"
+        ]
+      ]
+    ]
+  ],
+  "factor_panel": {
+    "end": "2026-12-30",
+    "previous": "2026-12-29",
+    "calendar_candidate": "2026-12-02",
+    "target": "2026-12-02",
+    "actual_start": null,
+    "basis": "Split-adjusted close, excluding distributions; in-window splits once",
+    "source": "No common publication-cleared source verified; Alpha Vantage terms reviewed",
+    "reason": "Verified comparable publication-cleared closes unavailable"
+  },
+  "dashboard": {
+    "VIX_Dec31_041631_CST": 17.68,
+    "VIX_Dec30_close": 16.82,
+    "SOFR_Dec29_pct": 4.21
+  }
+}
