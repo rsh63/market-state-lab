@@ -1,0 +1,126 @@
+{
+  "cutoff": "January 1, 2027, 6:28 a.m. CST (12:28 UTC). Times below are Chicago time.",
+  "stories": [
+    {
+      "source": "https://arxiv.org/abs/2612.50977",
+      "caption": "Shi et al. \u00b7 December 31, 2026",
+      "fact": "In a handwritten-digit experiment, replacing one of eight examples whose predictions were protected reversed the ranking of two update methods in 2,337 of 8,960 comparisons.",
+      "file": "2027-01-01-updates.png",
+      "alt": "One of eight protected examples changes; the favored update reverses in 2,337 of 8,960 comparisons."
+    },
+    {
+      "source": "https://arxiv.org/abs/2612.50826",
+      "caption": "Campbell, Nutz & Prosperi \u00b7 December 31, 2026",
+      "fact": "A new theoretical study compares a penalty on each trader\u2019s own speed with an impact cost tied to the group\u2019s trading speed. The two agree for a lone trader but give different incentives with competing traders.",
+      "file": "2027-01-01-impact.png",
+      "alt": "The comparison separates costs driven by the trader\u2019s own rate from costs driven by the group\u2019s average rate."
+    },
+    {
+      "source": "https://apnews.com/article/98875c4d203d516faf7cc4cf894e86a2",
+      "caption": "Associated Press \u00b7 December 31, 2026",
+      "fact": "The S&P 500 fell 0.9% on December 31, its fourth straight losing month ended that day, and the index still finished the year up about 6.1%.",
+      "file": "2027-01-01-spx.png",
+      "alt": "S&P 500 price change: December 31, minus 0.9%; calendar 2026, plus 6.1%."
+    },
+    {
+      "source": "https://oui.doleta.gov/press/2026/123126.pdf",
+      "caption": "U.S. Department of Labor \u00b7 December 31, 2026",
+      "fact": "Seasonally adjusted initial claims rose from a revised 182,000 to 188,000 in the week ended December 26. Reuters reported that disruptions to state filing systems complicated the comparison.",
+      "file": "2027-01-01-claims.png",
+      "alt": "Seasonally adjusted initial claims: revised previous week 182,000; week ended December 26, 188,000."
+    },
+    {
+      "source": "https://www.reuters.com/world/asia-pacific/south-korea-exports-post-best-year-more-than-half-century-ai-boom-2027-01-01/",
+      "caption": "Reuters \u00b7 January 1, 2027",
+      "fact": "South Korea reported December exports of 141.3 billion U.S. dollars, up 103.3% year over year. Semiconductor exports reached a record.",
+      "file": "2027-01-01-exports.png",
+      "alt": "December goods exports total 141.3 billion U.S. dollars; their value rose 103.3% from a year earlier."
+    }
+  ],
+  "graphic_inputs": [
+    [
+      "Which update wins?",
+      "Handwritten-digit experiment",
+      [
+        [
+          "Protected set",
+          "Replace one of eight examples"
+        ],
+        [
+          "Ranking reversals",
+          "2,337 of 8,960 comparisons"
+        ]
+      ]
+    ],
+    [
+      "Who moves the execution price?",
+      "Two cost specifications \u00b7 conceptual comparison",
+      [
+        [
+          "Individual cost",
+          "Own trading rate"
+        ],
+        [
+          "Shared impact",
+          "Group\u2019s average trading rate"
+        ]
+      ]
+    ],
+    [
+      "One index, two horizons",
+      "S&P 500 \u00b7 price change",
+      [
+        [
+          "December 31 session",
+          "\u22120.9%"
+        ],
+        [
+          "Calendar year 2026",
+          "+6.1%"
+        ]
+      ]
+    ],
+    [
+      "Weekly initial claims",
+      "Seasonally adjusted \u00b7 claimants",
+      [
+        [
+          "Previous week, revised",
+          "182,000"
+        ],
+        [
+          "Week ended December 26",
+          "188,000"
+        ]
+      ]
+    ],
+    [
+      "Korea\u2019s export surge",
+      "All goods \u00b7 December 2026",
+      [
+        [
+          "Export value",
+          "US$141.3 billion"
+        ],
+        [
+          "Year-over-year change",
+          "+103.3%"
+        ]
+      ]
+    ]
+  ],
+  "factor_panel": {
+    "end": "2026-12-31",
+    "previous": "2026-12-30",
+    "calendar_candidate": "2026-12-03",
+    "target": "2026-12-03",
+    "actual_start": null,
+    "basis": "Split-adjusted close, excluding distributions; in-window splits once",
+    "source": "No common publication-cleared source verified; Alpha Vantage terms reviewed",
+    "reason": "Verified comparable publication-cleared closes unavailable"
+  },
+  "dashboard": {
+    "VIX_Dec31_close": 17.69,
+    "SOFR_Dec30_pct": 4.2
+  }
+}
