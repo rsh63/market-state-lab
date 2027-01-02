@@ -1,0 +1,126 @@
+{
+  "cutoff": "January 2, 2027, 6:30 a.m. CST (12:30 UTC). Times below are Chicago time.",
+  "stories": [
+    {
+      "source": "https://arxiv.org/abs/2612.51103",
+      "caption": "Zahn / Sapience Labs \u00b7 December 31, 2026",
+      "fact": "In a continual-learning preprint, removing an obsolete API name from training replay did not teach the replacement. Explicit corrections helped recognition; only worked code examples raised the executable pass rate in the tested synthesis tasks.",
+      "file": "2027-01-02-rename.png",
+      "alt": "The diagram contrasts recognizing a renamed call with generating code that passes execution tests."
+    },
+    {
+      "source": "https://arxiv.org/abs/2612.50470",
+      "caption": "Stoyanov \u00b7 accepted manuscript posted December 31, 2026",
+      "fact": "An Econometric Theory paper shows that, under a multivariate L\u00e9vy return model, linear factor models become asymptotically adequate at lower sampling frequencies. Model error can also be smaller for portfolios than for individual stocks.",
+      "file": "2027-01-02-horizons.png",
+      "alt": "Two forms of aggregation are distinguished: combining returns across time and combining stocks in a portfolio."
+    },
+    {
+      "source": "https://apnews.com/article/98875c4d203d516faf7cc4cf894e86a2",
+      "caption": "Associated Press \u00b7 December 31, 2026",
+      "fact": "The benchmark ten-year yield reached 5.21% on December 31, from 5.06% late December 30. That was a 15-basis-point increase.",
+      "file": "2027-01-02-yields.png",
+      "alt": "Ten-year Treasury yield readings: 5.06% late December 30 and 5.21% on December 31."
+    },
+    {
+      "source": "https://www.reuters.com/legal/transactional/fed-injects-205b-repo-facility-ahead-year-end-2026-12-31/",
+      "caption": "Reuters / New York Fed data \u00b7 December 31, 2026",
+      "fact": "The New York Fed supplied $20.5 billion through standing repo operations on December 31. Separately, counterparties placed $22.3 billion at the Fed through reverse repo until Monday.",
+      "file": "2027-01-02-repo.png",
+      "alt": "Standing repo supplied $20.5 billion; reverse repo took in $22.3 billion, labeled as separate operations."
+    },
+    {
+      "source": "https://www.reuters.com/business/autos-transportation/byd-sells-46-million-vehicles-2026-growth-stays-flat-2027-01-01/",
+      "caption": "Reuters / BYD disclosure \u00b7 January 1, 2027",
+      "fact": "BYD sold 483,860 vehicles in December, up 15.1% year over year, but full-year sales of about 4.6 million were little changed from 2025.",
+      "file": "2027-01-02-byd.png",
+      "alt": "December unit sales of 483,860, up 15.1% year over year, are contrasted with roughly 4.6 million for 2026."
+    }
+  ],
+  "graphic_inputs": [
+    [
+      "Knowing a name vs. using it",
+      "API-renaming experiment \u00b7 conceptual comparison",
+      [
+        [
+          "Recognition test",
+          "Rank the replacement call"
+        ],
+        [
+          "Execution test",
+          "Generate working code"
+        ]
+      ]
+    ],
+    [
+      "What gets aggregated?",
+      "Linear factor-model adequacy \u00b7 theoretical result",
+      [
+        [
+          "Across time",
+          "Longer return intervals"
+        ],
+        [
+          "Across securities",
+          "Stocks combined in a portfolio"
+        ]
+      ]
+    ],
+    [
+      "A 15-basis-point rise",
+      "U.S. ten-year Treasury yield \u00b7 reported readings",
+      [
+        [
+          "December 30, late",
+          "5.06%"
+        ],
+        [
+          "December 31",
+          "5.21%"
+        ]
+      ]
+    ],
+    [
+      "Two sides of year-end funding",
+      "Federal Reserve operations \u00b7 separate gross amounts",
+      [
+        [
+          "Standing repo",
+          "$20.5bn supplied"
+        ],
+        [
+          "Reverse repo",
+          "$22.3bn placed at Fed"
+        ]
+      ]
+    ],
+    [
+      "One strong month, a flat year",
+      "BYD \u00b7 reported vehicle sales",
+      [
+        [
+          "December 2026",
+          "483,860 units (+15.1% y/y)"
+        ],
+        [
+          "Full-year 2026",
+          "About 4.6 million units"
+        ]
+      ]
+    ]
+  ],
+  "factor_panel": {
+    "end": "2026-12-31",
+    "previous": "2026-12-30",
+    "calendar_candidate": "2026-12-03",
+    "target": "2026-12-03",
+    "actual_start": null,
+    "basis": "Split-adjusted close, excluding distributions; in-window splits once",
+    "source": "No common publication-cleared source verified; Alpha Vantage terms reviewed",
+    "reason": "Verified comparable publication-cleared closes unavailable"
+  },
+  "dashboard": {
+    "VIX_Dec31_close": 17.69,
+    "SOFR_Dec30_pct": 4.2
+  }
+}
